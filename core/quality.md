@@ -4,13 +4,25 @@ Canonical Definition of Done and review bar.
 
 ## Done means
 
-- [ ] Requested outcome and error/denied cases checked.
-- [ ] Project lint/types/tests/build run and pass, or unavailable checks reported as such.
+- [ ] Every original acceptance criterion mapped to observed behavior, including error/denied cases; any authorized changes disclosed.
+- [ ] Applicable required lint/types/tests/build checks run and pass; unavailable or failing checks explicitly prevent a verified completion claim.
 - [ ] Affected callers and data flows checked for regression.
 - [ ] Tests protect changed behavior, not merely a mocked method call.
 - [ ] No introduced security holes, secrets, obsolete code or speculative abstractions.
 - [ ] Docs changed where facts changed, or explicitly unchanged with a reason.
 - [ ] Residual risks and follow-up work visible in the issue/PR.
+- [ ] [Agent integrity](workflow.md#agent-integrity) preserved; required independent review obtained or explicitly outstanding.
+
+## Completion status
+
+Use the status that matches the actual evidence:
+
+- COMPLETE: all authorized requirements and required checks satisfied.
+- PARTIAL: some requirements remain, even if implemented portions pass.
+- BLOCKED: an unresolved dependency, permission or failure prevents progress.
+- UNVERIFIED: implementation exists but required proof or review is missing.
+
+State the remaining criteria, failed or unrun checks and next action. Do not use COMPLETE for an unverified outcome. Non-applicable checks may be omitted with a concrete reason.
 
 ## Prioritize findings
 
