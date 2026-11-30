@@ -169,6 +169,15 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 | [adapters/opencode-v1.json](adapters/opencode-v1.json) | Legacy config example | OpenCode V1 only |
 | [scripts/host-adapters.test.mjs](scripts/host-adapters.test.mjs) | Static host policy tests | Host changes |
 
+## Quality pilot
+
+| Path | Purpose | Read when |
+| --- | --- | --- |
+| [quality/README.md](quality/README.md) | Guard, learning and enforcement boundaries | Opt-in quality tooling |
+| [quality/guard.mjs](quality/guard.mjs) | Committed diff and task policy checks | Enforcement |
+| [quality/learning.mjs](quality/learning.mjs) | Incident aggregation and rule review queue | Learning |
+| [quality/quality.test.mjs](quality/quality.test.mjs) | Guard and incident regression tests | Tool changes |
+
 ## Evaluation
 
 | Path | Purpose | Read when |
@@ -177,5 +186,9 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 | [eval/run-format.md](eval/run-format.md) | Paired run data format | Recording runs |
 | [eval/routing-cases.json](eval/routing-cases.json) | Routing pilot gold set | Routing evaluation |
 | [eval/tasks.json](eval/tasks.json) | Candidate task matrix | Fixture design |
+| [eval/run.mjs](eval/run.mjs) | Operator-driven paired runner | Live evaluation |
+| [eval/run.test.mjs](eval/run.test.mjs) | Synthetic integration tests | Runner changes |
+| [eval/pilot/fixture/clamp.mjs](eval/pilot/fixture/clamp.mjs) | Deliberately broken public smoke fixture | Harness smoke check |
+| [eval/pilot/check.mjs](eval/pilot/check.mjs) | Public acceptance/scope smoke checker | Harness smoke check |
 | [eval/score.mjs](eval/score.mjs) | Executable scoring | Evaluation |
 | [eval/score.test.mjs](eval/score.test.mjs) | Scorer self-tests | Evaluation changes |
