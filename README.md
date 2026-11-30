@@ -15,6 +15,7 @@ Created and maintained by Neuroklast · [neuroklast.net](https://neuroklast.net)
 - Routes tasks to focused skills instead of injecting a complete handbook into every session.
 - Adapts to existing project conventions, infrastructure and release policy.
 - Connects implementation with tests, security, accessibility and living documentation.
+- Explicit [agent integrity](core/workflow.md#agent-integrity) rules address evaluator gaming, concealed failures and fabricated completion evidence; enforceable controls require the host or project.
 - Installs selected skills locally; manages updates and removal using recorded hashes.
 - Covers web and native engineering, APIs, data, design systems, UI/UX, AI interfaces and applicable legal checks.
 

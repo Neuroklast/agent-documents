@@ -7,6 +7,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Add mandatory agent integrity guidance against evaluator gaming, fabricated evidence, concealed failures and self-approval; distinguish complete, partial, blocked and unverified outcomes, and document independent acceptance and enforcement boundaries.
+
 - Adopt the product name AXON by Neuroklast; keep repository paths and skill IDs compatible.
 
 - Harden local tooling and managed installer lifecycle; reconcile rule ownership, add reproducible evidence, comparison and original project branding.

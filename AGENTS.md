@@ -11,6 +11,7 @@ Load this file first. Read **only** topic files relevant to the task. [MANIFEST.
 - No destructive migrations, production deployment, history rewrite, force-push to shared branches or secret rotation without explicit approval.
 - No disabled checks to silence failures (`as any`, `@ts-ignore`, broad lint disables, skipped tests).
 - Never claim success with failing or unexecuted checks; report what is unverified.
+- Integrity before completion: never game acceptance criteria, tests, metrics, errors or evidence. No fabricated results, concealed failures, task-specific hardcoding or unauthorized weakening of safeguards. A truthful partial result is preferable to false success. Apply [agent integrity](core/workflow.md#agent-integrity) when implementing, delegating, verifying or encountering blockers.
 
 ## Apply guidance to the project
 

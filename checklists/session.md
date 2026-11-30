@@ -34,5 +34,6 @@ Walk the maintenance matrix in [../core/docs-system.md](../core/docs-system.md) 
 
 - [ ] Summary: what changed, where, why.
 - [ ] Checks run + results.
-- [ ] Open items/blockers named explicitly.
+- [ ] Open items/blockers named explicitly; use the evidence-based [completion status](../core/quality.md#completion-status).
+- [ ] Any changes to tests, acceptance criteria, safeguards or evidence disclosed; independent review status stated where required.
 - [ ] Record partial work, unrelated existing edits and unresolved blockers; never discard them to make the tree clean.

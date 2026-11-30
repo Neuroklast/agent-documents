@@ -16,7 +16,7 @@ Before saying "done", "fixed" or "complete":
 1. **Tests** — Run the relevant test command. Paste the pass/fail summary. If no automated test exists, document the manual steps and observed result.
 2. **Build / typecheck / lint** — Run the project's standard checks. Report the exit status.
 3. **Acceptance** — Map each acceptance criterion (from the request or plan) to a concrete observation that it holds.
-4. **Diff review** — Confirm the change is limited to what was requested and does not introduce obvious regressions.
+4. **Diff review** — Confirm the change is limited to what was requested and does not introduce obvious regressions. Inspect test, CI, validation and fallback changes against [agent integrity](../../core/workflow.md#agent-integrity).
 
 ## Rules
 
@@ -37,4 +37,4 @@ Verification:
 - Unverified: [anything not checked]
 ```
 
-If any required check is missing or red, the task is not done.
+If any required check is missing or red, the task is not done. Report COMPLETE, PARTIAL, BLOCKED or UNVERIFIED according to [quality criteria](../../core/quality.md#completion-status). Never invent independent review or approval.
