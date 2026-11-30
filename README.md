@@ -17,6 +17,7 @@ Created and maintained by Neuroklast · [neuroklast.net](https://neuroklast.net)
 - Connects implementation with tests, security, accessibility and living documentation.
 - Explicit [agent integrity](core/workflow.md#agent-integrity) rules address evaluator gaming, concealed failures and fabricated completion evidence; enforceable controls require the host or project.
 - Installs selected skills locally; manages updates and removal using recorded hashes.
+- Optional [quality pilot](quality/README.md) checks committed change scope, groups verified incident references and runs paired evaluations through operator-provided isolated wrappers.
 - Covers web and native engineering, APIs, data, design systems, UI/UX, AI interfaces and applicable legal checks.
 
 ## Practical use cases

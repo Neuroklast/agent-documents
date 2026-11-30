@@ -21,7 +21,7 @@ The objective is the authorized, observable outcome, not a passing metric or a c
 - When blocked, inspect the cause, attempt bounded legitimate alternatives, preserve existing work and report what remains. Do not convert an environment limitation, timeout or provider failure into a claim of success.
 - For high-risk changes or changes to evaluation/controls, separate implementation and acceptance review where possible. Use read-only independent review against the original criteria and actual diff. If unavailable, disclose the limitation and require human review rather than inventing approval.
 
-Markdown is advisory. For enforceable guarantees use project-authorized host permissions, protected baseline tests, independently controlled checks, branch protection and human approval as appropriate. Do not install enforcement or change repository settings without authorization. The implementing agent must not be the sole acceptance authority for high-risk changes.
+Markdown is advisory. For enforceable guarantees use project-authorized host permissions, protected baseline tests, independently controlled checks, branch protection and human approval as appropriate. Do not install enforcement or change repository settings without authorization. The implementing agent must not be the sole acceptance authority for high-risk changes. The optional [quality guard](../quality/README.md#enforcement-check-the-actual-candidate-commit) checks an immutable candidate diff against an independently controlled scope policy; it does not replace behavioral acceptance.
 
 ## Test integrity
 

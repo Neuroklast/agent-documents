@@ -36,6 +36,8 @@ Rules:
 
 Promotion does not delete the row (history stays append-only). After promotion, the topic file is the canonical rule; the lesson row remains as its origin.
 
+For structured, sanitized incident references across projects, the optional [learning tool](../quality/README.md#learning-identify-recurring-verified-failure-classes) proposes a review queue. It does not promote or modify rules automatically.
+
 ## Rules for agents
 
 - After any incident, regression, or "that surprised me" moment: add the lesson in the same session.
