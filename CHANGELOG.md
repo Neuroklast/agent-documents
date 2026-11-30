@@ -7,6 +7,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Add an opt-in committed-diff scope guard, incident recurrence review queue, and paired evaluation runner with a public smoke fixture and synthetic integration tests. Host isolation, protected checks and actual live model evidence remain operator responsibilities.
+
 - Add mandatory agent integrity guidance against evaluator gaming, fabricated evidence, concealed failures and self-approval; distinguish complete, partial, blocked and unverified outcomes, and document independent acceptance and enforcement boundaries.
 
 - Adopt the product name AXON by Neuroklast; keep repository paths and skill IDs compatible.
