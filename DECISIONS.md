@@ -32,3 +32,7 @@ Format: `YYYY-MM-DD: <decision or check> — <reason>`.
 - 2026-11-25: Adopt AXON by Neuroklast as the product identity; retain agent-documents repository and skill identifiers to avoid breaking existing installations. Trademark clearance remains a separate release requirement.
 
 - 2026-11-25: Add distinct risk-triggered workflows, not topic-sized skills for every technology; keep host runtime external and make load contracts conditional. Outcome claims require controlled evaluation.
+
+## 2026-11-30
+
+- Make agent integrity canonical in `core/workflow.md` and always visible in the router; use the existing quality and review workflows for evidence-based completion and independent high-risk review. Reason: prevent evaluator gaming, fabricated success and concealed failures without introducing a competing rule system. Markdown remains advisory; enforcement belongs to authorized project and host controls.
