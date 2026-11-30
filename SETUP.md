@@ -18,6 +18,8 @@ Check the [router](AGENTS.md), [skill index](skills/README.md), [workflow](core/
 - Identify whether acceptance tests, CI and approval controls are independently protected from the implementing agent. Report advisory-only guidance where host permissions or repository controls are absent; recommend project-specific enforcement without changing settings unless authorized.
 - Link shared guidance instead of duplicating it. If issue templates are requested and the project uses GitHub, adapt the optional [bug template](.github/ISSUE_TEMPLATE/bug.md), [feature template](.github/ISSUE_TEMPLATE/feature.md), [task template](.github/ISSUE_TEMPLATE/task.md) or [docs template](.github/ISSUE_TEMPLATE/docs.md). Preserve existing templates; configure any private security reporting link for the target project instead of copying the source repository's address. Keep project-specific rules in the project, not in reusable upstream files.
 
+For optional independently controlled scope checks and incident aggregation, see the [quality pilot](quality/README.md). Run these tools only with explicit project authorization; a candidate-owned checker is not independent enforcement.
+
 ## 3. Establish living documentation
 
 Use the existing docs layout where possible. Identify owners for architecture, public contracts, configuration, data, security, operations and testing where applicable. Record real behavior and verification commands. Do not generate empty documents for topics that do not exist.
