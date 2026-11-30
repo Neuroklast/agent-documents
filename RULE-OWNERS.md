@@ -4,9 +4,9 @@ Maintainer reference. Use the task router during normal sessions.
 
 | Rule / topic | Canonical file |
 | --- | --- |
-| Test integrity, red-test handling | `core/workflow.md` |
+| Agent integrity, evaluator gaming, blockers, test integrity and red-test handling | `core/workflow.md` |
 | Commit/PR scope, worktrees, branches | `core/git.md` |
-| Definition of Done, review criteria, coverage | `core/quality.md` |
+| Definition of Done, completion status, review criteria, coverage | `core/quality.md` |
 | Archive policy, docs maintenance | `core/docs-system.md` |
 | Secrets, least privilege, hardening | `security/security.md` |
 | Cache layers and invalidation | `backend/caching.md` |
