@@ -30,6 +30,7 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 | [scripts/language-check.test.mjs](scripts/language-check.test.mjs) | Regression tests for the language checks | Language-check changes |
 | [scripts/measure-docs.mjs](scripts/measure-docs.mjs) | Inventory and size metrics for language-migration evidence | Baseline or final measurement |
 | [reports/migration-report.json](reports/migration-report.json) | Language-migration evidence: baseline/final metrics, groups, evaluation status, limitations | Reviewing the language migration |
+| [reports/pr-body.md](reports/pr-body.md) | Pull request description for the language migration | Reviewing PR #10 |
 | [scripts/install-skills.mjs](scripts/install-skills.mjs) | Copies `skills/` into `.agents/skills/` and `.claude/skills/` | Adopting skills into a project |
 | [scripts/install-skills.test.mjs](scripts/install-skills.test.mjs) | Installer default and link-rewrite regression tests | Changing skill installation |
 | [examples/hooks/README.md](examples/hooks/README.md) | Deterministic gate hook examples (Claude Code) | Setting up enforcement |
