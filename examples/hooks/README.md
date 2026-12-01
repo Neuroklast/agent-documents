@@ -41,4 +41,4 @@ export POST_EDIT_LINT_BIN="node"
 export POST_EDIT_LINT_ARGS='["node_modules/eslint/bin/eslint.js"]'
 ```
 
-Requirements: Node 20+. Configure an executable that supports the `--` argument separator; do not pass shell snippets. No shell is used, including on Windows (invoke JS CLIs through Node). The linter is bounded to 30 seconds. Hook failures are feedback, not proof that an edit was prevented. The deny hook returns a structured denial for recognized patterns; unmatched commands still require the host's permissions.
+Requirements: Node 20+. Configure an executable that supports the `--` argument separator. Do not pass shell snippets. No shell is used, including on Windows (invoke JS CLIs through Node). The linter is bounded to 30 seconds. Hook failures are feedback, not evidence that an edit was prevented. The deny hook returns a structured denial for recognized patterns; unmatched commands still require the host's permissions.

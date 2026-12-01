@@ -1,0 +1,1474 @@
+{
+  "generatedAt": "2026-12-01T10:13:48.500Z",
+  "commit": "401e4f479ece7f83a41729fea648a5f39d25820b",
+  "reference": "ASD-STE100 Issue 9 (writing-rules subset; see core/language-standard.md)",
+  "metrics": {
+    "documents": 139,
+    "skills": 39,
+    "words": 41918,
+    "sentences": 3211,
+    "lines": 4997,
+    "estimatedTokens": 76007,
+    "brokenLinks": 0,
+    "duplicateLines": 30,
+    "testFailures": null,
+    "docCheckFailures": 0
+  },
+  "brokenLinks": [],
+  "files": [
+    {
+      "path": ".github/copilot-instructions.md",
+      "category": [
+        "mandatory",
+        "configuration"
+      ],
+      "lines": 2,
+      "words": 12,
+      "sentences": 2,
+      "tokens": 20
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug.md",
+      "category": [
+        "configuration"
+      ],
+      "lines": 42,
+      "words": 127,
+      "sentences": 7,
+      "tokens": 164
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/docs.md",
+      "category": [
+        "configuration"
+      ],
+      "lines": 27,
+      "words": 77,
+      "sentences": 2,
+      "tokens": 113
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature.md",
+      "category": [
+        "configuration"
+      ],
+      "lines": 44,
+      "words": 132,
+      "sentences": 6,
+      "tokens": 170
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/task.md",
+      "category": [
+        "configuration"
+      ],
+      "lines": 28,
+      "words": 82,
+      "sentences": 3,
+      "tokens": 103
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "category": [
+        "configuration"
+      ],
+      "lines": 28,
+      "words": 130,
+      "sentences": 11,
+      "tokens": 219
+    },
+    {
+      "path": "adapters/claude-code.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 71,
+      "sentences": 11,
+      "tokens": 142
+    },
+    {
+      "path": "adapters/codex.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 66,
+      "sentences": 8,
+      "tokens": 138
+    },
+    {
+      "path": "adapters/copilot.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 70,
+      "sentences": 8,
+      "tokens": 158
+    },
+    {
+      "path": "adapters/gemini-cli.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 64,
+      "sentences": 8,
+      "tokens": 130
+    },
+    {
+      "path": "adapters/opencode.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 121,
+      "sentences": 12,
+      "tokens": 237
+    },
+    {
+      "path": "adapters/README.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 24,
+      "words": 210,
+      "sentences": 13,
+      "tokens": 354
+    },
+    {
+      "path": "AGENTS.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 103,
+      "words": 1067,
+      "sentences": 46,
+      "tokens": 2445
+    },
+    {
+      "path": "ai/engineering.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 10,
+      "words": 172,
+      "sentences": 15,
+      "tokens": 359
+    },
+    {
+      "path": "backend/api.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 40,
+      "words": 279,
+      "sentences": 25,
+      "tokens": 482
+    },
+    {
+      "path": "backend/auth.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 61,
+      "words": 460,
+      "sentences": 38,
+      "tokens": 810
+    },
+    {
+      "path": "backend/caching.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 52,
+      "words": 396,
+      "sentences": 34,
+      "tokens": 646
+    },
+    {
+      "path": "backend/data-and-schema.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 71,
+      "words": 554,
+      "sentences": 46,
+      "tokens": 929
+    },
+    {
+      "path": "backend/integrations.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 64,
+      "words": 495,
+      "sentences": 50,
+      "tokens": 908
+    },
+    {
+      "path": "backend/performance.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 124,
+      "sentences": 10,
+      "tokens": 247
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 40,
+      "words": 388,
+      "sentences": 29,
+      "tokens": 803
+    },
+    {
+      "path": "checklists/launch.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 35,
+      "words": 279,
+      "sentences": 20,
+      "tokens": 499
+    },
+    {
+      "path": "checklists/pr.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 49,
+      "words": 303,
+      "sentences": 29,
+      "tokens": 457
+    },
+    {
+      "path": "checklists/release.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 48,
+      "words": 343,
+      "sentences": 37,
+      "tokens": 538
+    },
+    {
+      "path": "checklists/session.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 40,
+      "words": 288,
+      "sentences": 31,
+      "tokens": 506
+    },
+    {
+      "path": "CLAUDE.md",
+      "category": [
+        "mandatory",
+        "configuration"
+      ],
+      "lines": 2,
+      "words": 1,
+      "sentences": 0,
+      "tokens": 3
+    },
+    {
+      "path": "core/agent-orchestration.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 13,
+      "words": 197,
+      "sentences": 16,
+      "tokens": 378
+    },
+    {
+      "path": "core/architecture-quality-programme.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 42,
+      "words": 483,
+      "sentences": 36,
+      "tokens": 853
+    },
+    {
+      "path": "core/architecture.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 68,
+      "words": 479,
+      "sentences": 42,
+      "tokens": 799
+    },
+    {
+      "path": "core/brownfield.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 9,
+      "words": 103,
+      "sentences": 11,
+      "tokens": 214
+    },
+    {
+      "path": "core/clean-code.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 37,
+      "words": 304,
+      "sentences": 36,
+      "tokens": 547
+    },
+    {
+      "path": "core/context-budget.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 36,
+      "words": 276,
+      "sentences": 26,
+      "tokens": 427
+    },
+    {
+      "path": "core/docs-system.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 59,
+      "words": 549,
+      "sentences": 31,
+      "tokens": 954
+    },
+    {
+      "path": "core/git.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 53,
+      "words": 352,
+      "sentences": 43,
+      "tokens": 607
+    },
+    {
+      "path": "core/handoff.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 10,
+      "words": 143,
+      "sentences": 13,
+      "tokens": 277
+    },
+    {
+      "path": "core/language-standard.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 81,
+      "words": 863,
+      "sentences": 72,
+      "tokens": 1403
+    },
+    {
+      "path": "core/monorepo.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 7,
+      "words": 89,
+      "sentences": 7,
+      "tokens": 177
+    },
+    {
+      "path": "core/quality.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 45,
+      "words": 350,
+      "sentences": 43,
+      "tokens": 642
+    },
+    {
+      "path": "core/regression.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 61,
+      "words": 355,
+      "sentences": 43,
+      "tokens": 588
+    },
+    {
+      "path": "core/workflow.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 42,
+      "words": 635,
+      "sentences": 67,
+      "tokens": 1223
+    },
+    {
+      "path": "DECISIONS.md",
+      "category": [
+        "historical",
+        "mandatory"
+      ],
+      "lines": 46,
+      "words": 618,
+      "sentences": 43,
+      "tokens": 1199
+    },
+    {
+      "path": "eval/protocol.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 11,
+      "words": 266,
+      "sentences": 29,
+      "tokens": 499
+    },
+    {
+      "path": "eval/README.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 32,
+      "words": 262,
+      "sentences": 17,
+      "tokens": 493
+    },
+    {
+      "path": "eval/run-format.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 17,
+      "words": 189,
+      "sentences": 7,
+      "tokens": 304
+    },
+    {
+      "path": "examples/hooks/README.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 45,
+      "words": 230,
+      "sentences": 10,
+      "tokens": 437
+    },
+    {
+      "path": "frontend/accessibility.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 68,
+      "words": 512,
+      "sentences": 48,
+      "tokens": 922
+    },
+    {
+      "path": "frontend/components.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 50,
+      "words": 373,
+      "sentences": 33,
+      "tokens": 677
+    },
+    {
+      "path": "frontend/design.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 53,
+      "words": 419,
+      "sentences": 35,
+      "tokens": 796
+    },
+    {
+      "path": "frontend/performance.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 61,
+      "words": 438,
+      "sentences": 39,
+      "tokens": 796
+    },
+    {
+      "path": "frontend/scroll-motion.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 56,
+      "words": 505,
+      "sentences": 48,
+      "tokens": 951
+    },
+    {
+      "path": "frontend/ui.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 55,
+      "words": 471,
+      "sentences": 40,
+      "tokens": 844
+    },
+    {
+      "path": "frontend/ux.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 63,
+      "words": 428,
+      "sentences": 33,
+      "tokens": 715
+    },
+    {
+      "path": "GEMINI.md",
+      "category": [
+        "mandatory",
+        "configuration"
+      ],
+      "lines": 2,
+      "words": 1,
+      "sentences": 0,
+      "tokens": 3
+    },
+    {
+      "path": "legal/compliance-de.md",
+      "category": [
+        "legal"
+      ],
+      "lines": 47,
+      "words": 547,
+      "sentences": 38,
+      "tokens": 973
+    },
+    {
+      "path": "legal/legal-maintenance.md",
+      "category": [
+        "legal"
+      ],
+      "lines": 54,
+      "words": 451,
+      "sentences": 25,
+      "tokens": 725
+    },
+    {
+      "path": "legal/licensing.md",
+      "category": [
+        "legal"
+      ],
+      "lines": 42,
+      "words": 289,
+      "sentences": 21,
+      "tokens": 481
+    },
+    {
+      "path": "lessons/data-auth.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 34,
+      "words": 666,
+      "sentences": 30,
+      "tokens": 921
+    },
+    {
+      "path": "lessons/process.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 28,
+      "words": 500,
+      "sentences": 23,
+      "tokens": 666
+    },
+    {
+      "path": "lessons/README.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 44,
+      "words": 311,
+      "sentences": 19,
+      "tokens": 518
+    },
+    {
+      "path": "lessons/realtime-native.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 36,
+      "words": 663,
+      "sentences": 31,
+      "tokens": 957
+    },
+    {
+      "path": "lessons/ui-ux.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 30,
+      "words": 570,
+      "sentences": 25,
+      "tokens": 837
+    },
+    {
+      "path": "lessons/web-platform.md",
+      "category": [
+        "historical"
+      ],
+      "lines": 30,
+      "words": 572,
+      "sentences": 25,
+      "tokens": 823
+    },
+    {
+      "path": "MANIFEST.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 194,
+      "words": 1780,
+      "sentences": 4,
+      "tokens": 3636
+    },
+    {
+      "path": "native/mobile.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 9,
+      "words": 111,
+      "sentences": 9,
+      "tokens": 230
+    },
+    {
+      "path": "operations/deployment.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 11,
+      "words": 152,
+      "sentences": 14,
+      "tokens": 315
+    },
+    {
+      "path": "operations/incidents.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 10,
+      "words": 142,
+      "sentences": 12,
+      "tokens": 277
+    },
+    {
+      "path": "operations/observability.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 10,
+      "words": 136,
+      "sentences": 12,
+      "tokens": 281
+    },
+    {
+      "path": "operations/resilience.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 8,
+      "words": 138,
+      "sentences": 11,
+      "tokens": 271
+    },
+    {
+      "path": "README.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 61,
+      "words": 599,
+      "sentences": 39,
+      "tokens": 1281
+    },
+    {
+      "path": "reports/pr-body.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 94,
+      "words": 1208,
+      "sentences": 45,
+      "tokens": 2159
+    },
+    {
+      "path": "roles/architect.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 36,
+      "words": 184,
+      "sentences": 26,
+      "tokens": 331
+    },
+    {
+      "path": "roles/compliance-officer.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 24,
+      "words": 119,
+      "sentences": 11,
+      "tokens": 246
+    },
+    {
+      "path": "roles/README.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 24,
+      "words": 145,
+      "sentences": 8,
+      "tokens": 266
+    },
+    {
+      "path": "roles/reviewer.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 36,
+      "words": 177,
+      "sentences": 14,
+      "tokens": 280
+    },
+    {
+      "path": "roles/security-auditor.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 26,
+      "words": 120,
+      "sentences": 15,
+      "tokens": 262
+    },
+    {
+      "path": "roles/tester.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 35,
+      "words": 189,
+      "sentences": 23,
+      "tokens": 359
+    },
+    {
+      "path": "RULE-OWNERS.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 38,
+      "words": 274,
+      "sentences": 4,
+      "tokens": 514
+    },
+    {
+      "path": "SECURITY.md",
+      "category": [
+        "legal",
+        "descriptive"
+      ],
+      "lines": 24,
+      "words": 146,
+      "sentences": 12,
+      "tokens": 293
+    },
+    {
+      "path": "security/owasp-llm.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 22,
+      "words": 220,
+      "sentences": 18,
+      "tokens": 403
+    },
+    {
+      "path": "security/security.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 54,
+      "words": 385,
+      "sentences": 36,
+      "tokens": 735
+    },
+    {
+      "path": "security/supply-chain.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 12,
+      "words": 180,
+      "sentences": 16,
+      "tokens": 397
+    },
+    {
+      "path": "security/web-api.md",
+      "category": [
+        "mandatory",
+        "descriptive"
+      ],
+      "lines": 66,
+      "words": 472,
+      "sentences": 39,
+      "tokens": 905
+    },
+    {
+      "path": "SETUP.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 42,
+      "words": 797,
+      "sentences": 83,
+      "tokens": 1507
+    },
+    {
+      "path": "SKILL.md",
+      "category": [
+        "mandatory"
+      ],
+      "lines": 18,
+      "words": 165,
+      "sentences": 20,
+      "tokens": 292
+    },
+    {
+      "path": "skills/accessible-ui/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 22,
+      "words": 167,
+      "sentences": 11,
+      "tokens": 358
+    },
+    {
+      "path": "skills/ai-interaction-ux/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 186,
+      "sentences": 17,
+      "tokens": 383
+    },
+    {
+      "path": "skills/async-ui/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 17,
+      "words": 178,
+      "sentences": 15,
+      "tokens": 371
+    },
+    {
+      "path": "skills/c-realtime/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 51,
+      "words": 410,
+      "sentences": 33,
+      "tokens": 733
+    },
+    {
+      "path": "skills/change-plan-review/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 163,
+      "sentences": 19,
+      "tokens": 318
+    },
+    {
+      "path": "skills/complexity-review/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 23,
+      "words": 240,
+      "sentences": 19,
+      "tokens": 469
+    },
+    {
+      "path": "skills/context-thread/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 42,
+      "words": 249,
+      "sentences": 15,
+      "tokens": 393
+    },
+    {
+      "path": "skills/data-heavy-ui/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 17,
+      "words": 175,
+      "sentences": 14,
+      "tokens": 344
+    },
+    {
+      "path": "skills/data-migration/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 173,
+      "sentences": 18,
+      "tokens": 382
+    },
+    {
+      "path": "skills/design-systems/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 155,
+      "sentences": 14,
+      "tokens": 346
+    },
+    {
+      "path": "skills/evidence-review/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 22,
+      "words": 291,
+      "sentences": 23,
+      "tokens": 559
+    },
+    {
+      "path": "skills/forms-and-content/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 173,
+      "sentences": 14,
+      "tokens": 352
+    },
+    {
+      "path": "skills/frontend-architecture/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 18,
+      "words": 188,
+      "sentences": 17,
+      "tokens": 395
+    },
+    {
+      "path": "skills/frontend-taste/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 15,
+      "words": 164,
+      "sentences": 14,
+      "tokens": 308
+    },
+    {
+      "path": "skills/frontend-ui/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 19,
+      "words": 188,
+      "sentences": 24,
+      "tokens": 419
+    },
+    {
+      "path": "skills/humanize-output/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 45,
+      "words": 362,
+      "sentences": 19,
+      "tokens": 561
+    },
+    {
+      "path": "skills/incident-response/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 144,
+      "sentences": 18,
+      "tokens": 305
+    },
+    {
+      "path": "skills/incremental-delivery/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 23,
+      "words": 267,
+      "sentences": 29,
+      "tokens": 516
+    },
+    {
+      "path": "skills/information-architecture/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 163,
+      "sentences": 13,
+      "tokens": 337
+    },
+    {
+      "path": "skills/interaction-design/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 156,
+      "sentences": 16,
+      "tokens": 335
+    },
+    {
+      "path": "skills/launch-compliance-audit/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 53,
+      "words": 406,
+      "sentences": 27,
+      "tokens": 699
+    },
+    {
+      "path": "skills/load-contract/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 14,
+      "words": 135,
+      "sentences": 12,
+      "tokens": 242
+    },
+    {
+      "path": "skills/minimal-change/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 35,
+      "words": 243,
+      "sentences": 21,
+      "tokens": 398
+    },
+    {
+      "path": "skills/plan-first/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 39,
+      "words": 249,
+      "sentences": 32,
+      "tokens": 446
+    },
+    {
+      "path": "skills/pr-comment-concise/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 42,
+      "words": 255,
+      "sentences": 27,
+      "tokens": 395
+    },
+    {
+      "path": "skills/README.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 53,
+      "words": 444,
+      "sentences": 10,
+      "tokens": 1047
+    },
+    {
+      "path": "skills/repository-context/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 177,
+      "sentences": 20,
+      "tokens": 361
+    },
+    {
+      "path": "skills/requirements-clarity/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 23,
+      "words": 250,
+      "sentences": 21,
+      "tokens": 486
+    },
+    {
+      "path": "skills/responsive-ui/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 167,
+      "sentences": 12,
+      "tokens": 360
+    },
+    {
+      "path": "skills/rest-guidelines/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 37,
+      "words": 340,
+      "sentences": 31,
+      "tokens": 659
+    },
+    {
+      "path": "skills/security-owasp/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 44,
+      "words": 294,
+      "sentences": 30,
+      "tokens": 483
+    },
+    {
+      "path": "skills/systematic-debugging/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 27,
+      "words": 242,
+      "sentences": 27,
+      "tokens": 376
+    },
+    {
+      "path": "skills/tdd-extraction/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 37,
+      "words": 276,
+      "sentences": 26,
+      "tokens": 433
+    },
+    {
+      "path": "skills/trustworthy-ux/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 154,
+      "sentences": 15,
+      "tokens": 338
+    },
+    {
+      "path": "skills/ui-performance-motion/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 156,
+      "sentences": 13,
+      "tokens": 331
+    },
+    {
+      "path": "skills/ux-quality-review/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 22,
+      "words": 194,
+      "sentences": 16,
+      "tokens": 413
+    },
+    {
+      "path": "skills/ux-research/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 20,
+      "words": 155,
+      "sentences": 15,
+      "tokens": 334
+    },
+    {
+      "path": "skills/verification-before-done/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 41,
+      "words": 317,
+      "sentences": 25,
+      "tokens": 520
+    },
+    {
+      "path": "skills/video-scrubbing/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 37,
+      "words": 227,
+      "sentences": 26,
+      "tokens": 395
+    },
+    {
+      "path": "skills/visual-design/SKILL.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 21,
+      "words": 179,
+      "sentences": 15,
+      "tokens": 356
+    },
+    {
+      "path": "stack/cloudflare-r2.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 45,
+      "words": 315,
+      "sentences": 28,
+      "tokens": 543
+    },
+    {
+      "path": "stack/cpp-juce.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 57,
+      "words": 432,
+      "sentences": 39,
+      "tokens": 779
+    },
+    {
+      "path": "stack/nextjs.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 49,
+      "words": 367,
+      "sentences": 29,
+      "tokens": 693
+    },
+    {
+      "path": "stack/supabase.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 54,
+      "words": 373,
+      "sentences": 28,
+      "tokens": 696
+    },
+    {
+      "path": "stack/typescript.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 40,
+      "words": 275,
+      "sentences": 27,
+      "tokens": 489
+    },
+    {
+      "path": "templates/ADR.md",
+      "category": [
+        "template"
+      ],
+      "lines": 34,
+      "words": 98,
+      "sentences": 12,
+      "tokens": 157
+    },
+    {
+      "path": "templates/deviation-record.md",
+      "category": [
+        "template"
+      ],
+      "lines": 44,
+      "words": 114,
+      "sentences": 4,
+      "tokens": 176
+    },
+    {
+      "path": "templates/feature-spec.md",
+      "category": [
+        "template"
+      ],
+      "lines": 51,
+      "words": 126,
+      "sentences": 7,
+      "tokens": 195
+    },
+    {
+      "path": "templates/PRD.md",
+      "category": [
+        "template"
+      ],
+      "lines": 63,
+      "words": 223,
+      "sentences": 16,
+      "tokens": 317
+    },
+    {
+      "path": "templates/quality-journal-entry.md",
+      "category": [
+        "template"
+      ],
+      "lines": 15,
+      "words": 140,
+      "sentences": 10,
+      "tokens": 235
+    },
+    {
+      "path": "testing/contracts-ci.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 60,
+      "words": 441,
+      "sentences": 28,
+      "tokens": 726
+    },
+    {
+      "path": "testing/e2e.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 61,
+      "words": 376,
+      "sentences": 40,
+      "tokens": 627
+    },
+    {
+      "path": "testing/living-docs-gate.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 23,
+      "words": 285,
+      "sentences": 30,
+      "tokens": 495
+    },
+    {
+      "path": "testing/strategy.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 64,
+      "words": 410,
+      "sentences": 24,
+      "tokens": 667
+    },
+    {
+      "path": "testing/unit.md",
+      "category": [
+        "recommended",
+        "descriptive"
+      ],
+      "lines": 52,
+      "words": 282,
+      "sentences": 29,
+      "tokens": 510
+    }
+  ]
+}

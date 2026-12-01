@@ -14,7 +14,7 @@ Load for: interaction states, feedback, errors, confirmations.
 
 ## Feedback
 
-- Use the repo's toast/notification primitive. NEVER `alert()` / `confirm()`.
+- Use the repository's toast/notification primitive. NEVER `alert()` / `confirm()`.
 - Toasts: short, action-named ("Changes saved"), never technical ("POST 200").
 - Destructive actions: confirmation dialog naming consequences and related records.
 - Long operations: progress state, not silent waiting. Optimistic updates only when rollback is defined.

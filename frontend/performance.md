@@ -5,7 +5,7 @@ Load for: performance work, heavy widgets, images, bundles.
 ## Measure first
 
 - Profile before optimizing: bundle analyzer, Lighthouse, PerformanceObserver. NEVER optimize by intuition.
-- Budgets per repo (bundle size, LCP, INP, CLS; lab diagnostics such as TBT). CI-enforced where available.
+- Budgets per repository (bundle size, LCP, INP, CLS; lab diagnostics such as TBT). CI-enforced where available.
 - Web field targets at the 75th percentile: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1. Segment by device and record coverage; lab scores are not field evidence. See [Web Vitals](https://web.dev/articles/vitals).
 - Regressions: compare against the last known baseline, not absolute ideals.
 

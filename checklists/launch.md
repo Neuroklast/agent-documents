@@ -6,7 +6,7 @@ Apply the technical and operator/legal checks relevant to the actual product and
 
 - [ ] All CI gates green on the release commit; production SHA verified.
 - [ ] HTTPS + HSTS; security headers present (CSP, frame-options, referrer, permissions).
-- [ ] Secrets: none in the bundle/repo; all env vars set in production; `.env.example` current.
+- [ ] Secrets: none in the bundle/repository; all env vars set in production; `.env.example` current.
 - [ ] Database: schema applied, RLS enabled + probed, backups configured and **restore-tested**.
 - [ ] Auth: admin account created, MFA available, login rate-limited, lockout persisted.
 - [ ] Rate limits active on public write endpoints (fail closed).
@@ -24,7 +24,7 @@ Apply the technical and operator/legal checks relevant to the actual product and
 
 ## Verification evidence
 
-- [ ] Consent proof: network log shows no third-party requests before consent.
+- [ ] Consent evidence: network log shows no third-party requests before consent.
 - [ ] Applicable accessibility checks, including keyboard, assistive technology, resize/reflow and automated evidence ([baseline](../frontend/accessibility.md)).
 - [ ] Mobile: legal pages reachable, no clipped content.
 - [ ] Load/rate-limit smoke: abuse-prone endpoints reject over-limit.

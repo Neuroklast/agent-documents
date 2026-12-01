@@ -39,7 +39,7 @@ High-risk shared surfaces (typical):
 4. Role/permission visibility unchanged for each role.
 5. Create → edit → delete roundtrip works.
 6. Dashboard aggregates match list data.
-7. Applicable cross-user and cross-tenant access is denied.
+7. The application denies applicable cross-user and cross-tenant access.
 8. Exports/PDFs render and download.
 9. Empty states and error states render.
 10. Mobile layout: chrome, scroll, dialogs.

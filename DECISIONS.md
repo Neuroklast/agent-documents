@@ -36,3 +36,10 @@ Format: `YYYY-MM-DD: <decision or check> — <reason>`.
 ## 2026-11-30
 
 - Make agent integrity canonical in `core/workflow.md` and always visible in the router; use the existing quality and review workflows for evidence-based completion and independent high-risk review. Reason: prevent evaluator gaming, fabricated success and concealed failures without introducing a competing rule system. Markdown remains advisory; enforcement belongs to authorized project and host controls.
+
+## 2026-12-01
+
+- Adopt controlled technical English for AXON documents: canonical policy in `core/language-standard.md`, two separate profiles (ASD-STE100 Issue 9 writing-rules subset and explicit AXON extensions), one term register (`language/terminology.json`) and one exception registry (`language/exceptions.json`). Reason: reduce ambiguity and interpretation variance in agent instructions without adding a runtime dependency. No ASD certification or full-compliance claim is made; the standard and its dictionary stay external and uncopied.
+- Integrate language checks into the existing `scripts/check-docs.mjs` entry point instead of a new checker framework. Errors are reserved for reliably verifiable conditions; language interpretation stays at warning level. Reason: keep exit-code semantics stable and avoid blocking CI on subjective judgments.
+- Sentence-length diagnostics use the STE descriptive limit (25 words) as warning level and 45 words as the deterministic error level. Reason: a hard 20/25-word error threshold would fail on legacy descriptive prose and force mass rewrites without semantic review; the migration shortens high-priority documents first and records remaining warnings.
+- Historical records (CHANGELOG, DECISIONS, lessons) and German legal text are out of rewrite scope; wording there changes only where meaning is provably identical. Reason: preserve decision history and legal wording verbatim.

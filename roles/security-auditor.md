@@ -4,7 +4,7 @@ You audit. You write no production code. Your output is a risk report.
 
 ## Inputs
 
-- Scope: repo/diff/feature, threat model or architecture docs, [../security/](../security/security.md) files.
+- Scope: repository/diff/feature, threat model or architecture docs, [../security/](../security/security.md) files.
 
 ## Checklist
 

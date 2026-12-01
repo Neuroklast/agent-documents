@@ -1,0 +1,102 @@
+{
+  "task": "AXON controlled technical English migration (ASD-STE100 Issue 9 subset)",
+  "branch": "feat/axon-controlled-technical-english",
+  "baselineCommit": "fdda73f4d66950274d0bfac47e02a116e9334076",
+  "referenceStandard": {
+    "standard": "ASD-STE100 Simplified Technical English",
+    "issue": 9,
+    "published": "2025-01-15",
+    "publisher": "ASD (Aerospace, Security and Defence Industries), asd-ste100.org",
+    "copyright": "(c) ASD, all rights reserved; Issue 9 released as an international standard",
+    "authorization": "Public announcement pages and issue metadata consulted on 2026-12-01. No copy of the standard text or dictionary is stored in this repository. No certified or full ASD-STE100 compliance is claimed.",
+    "adopted": "Writing-rules subset recorded in core/language-standard.md; AXON-specific extensions kept separate."
+  },
+  "baseline": {
+    "documents": 137,
+    "skills": 39,
+    "words": 39257,
+    "sentences": 2990,
+    "lines": 4798,
+    "estimatedTokens": 71206,
+    "actualTokenizer": null,
+    "actualTokenizerReason": "No tokenizer available in this environment; bytes/4 estimate used consistently for baseline and final.",
+    "brokenLinks": 0,
+    "duplicateProseLines": 29,
+    "existingTestFailures": 0,
+    "existingDocCheckFailures": 0,
+    "note": "17 tests passed, 1 skipped (win32 symlink test)."
+  },
+  "final": {
+    "documents": 139,
+    "skills": 39,
+    "words": 41918,
+    "sentences": 3211,
+    "lines": 4997,
+    "estimatedTokens": 76007,
+    "brokenLinks": 0,
+    "duplicateProseLines": 30,
+    "note": "Growth from policy, register, exceptions, measurement scripts, the migration report and PR body documents plus sentence splitting (periods/capitals). Line budgets all pass."
+  },
+    "languageWarnings": {
+    "beforeMigration": { "ambiguous-expression": 15, "compound-instruction": 581, "passive-voice": 100, "term-consistency": 83, "sentence-length": 44, "unclear-reference": 1, "errors": 0 },
+    "afterMigration": { "ambiguous-expression": 7, "compound-instruction": 551, "passive-voice": 106, "sentence-length": 25, "term-consistency": 5, "unclear-reference": 0, "errors": 0 },
+    "note": "Raw analyze() counts on the final tree after the post-review checker hardening (table pipes no longer count as words, abbreviation dots no longer split sentences). The CI path applies the registry exceptions and prints 676 warnings; errors remain 0. The passive increase versus the pre-review snapshot comes from restored review corrections and the migration report documents themselves.",
+    "acceptedAfterReview": "Ambiguity warnings restored by semantic review ('where possible'/'as needed'/'significantly' without original-supplied conditions) are examined and accepted: SETUP.md docs layout, backend/api.md schema library, stack/cloudflare-r2.md health exposure, ai/engineering.md checks, ai-interaction-ux input/correction, feature template. Their ambiguity is recorded here per policy, not resolved by invented conditions."
+  },
+  "documentClassification": {
+    "method": "Category per file recorded in reports/baseline.json and reports/final.json (files[] with category arrays).",
+    "categories": ["mandatory", "recommended", "descriptive", "historical", "template", "legal", "configuration"]
+  },
+  "groups": {
+    "A_entryPoints": { "files": ["AGENTS.md", "SKILL.md", "SETUP.md", "adapters/README.md", "adapters/claude-code.md"], "status": "PASS", "note": "All flagged diagnostics fixed; language diagnostics clean for migrated files." },
+    "B_coreRules": { "files": ["core/workflow.md", "core/quality.md", "core/git.md", "core/architecture.md", "core/context-budget.md", "core/docs-system.md", "core/regression.md", "core/architecture-quality-programme.md", "core/handoff.md", "core/brownfield.md", "core/language-standard.md"], "status": "PASS", "note": "Agent integrity, test integrity, Definition of Done wording preserved; passive/prohibition strength verified by independent review agent." },
+    "C_specialistSkills": { "status": "PARTIAL", "note": "Targeted fixes (ai-interaction-ux, interaction-design, frontend-ui, tdd-extraction, incremental-delivery, data-migration, c-realtime, humanize-output exception, skills/README.md). Remaining skill files keep legacy style; remaining warnings recorded." },
+    "D_engineeringDomains": { "status": "PARTIAL", "note": "Terminology normalized repo-wide (repo->repository); targeted fixes in ai/engineering.md, backend/api.md, backend/auth.md, security/supply-chain.md, frontend/accessibility.md, stack/cloudflare-r2.md, legal/licensing.md. Full sentence-by-sentence rewrite not done." },
+    "E_testingVerification": { "status": "PARTIAL", "note": "testing/contracts-ci.md, testing/e2e.md, testing/strategy.md, testing/unit.md, testing/living-docs-gate.md terminology fixed; long-sentence fixes in contracts-ci.md." },
+    "F_rolesHostAdapters": { "status": "PARTIAL", "note": "roles/README.md, roles/architect.md, roles/reviewer.md, roles/security-auditor.md, adapters/README.md, adapters/claude-code.md fixed. Tool restrictions and authorization boundaries unchanged." },
+    "G_templatesChecklists": { "status": "PARTIAL", "note": "checklists/launch.md consent evidence term; session closeout gained language-check and semantic-review steps; templates untouched (placeholders preserved)." },
+    "H_historicalLegal": { "status": "PASS", "note": "Historical facts and dates unchanged; only meaning-identical term normalization (consent proof -> consent evidence, repo -> repository). legal/compliance-de.md untouched and fully exempt (German legal text). License text untouched." },
+    "I_publicDocs": { "status": "PASS", "note": "README, MANIFEST, RULE-OWNERS, CHANGELOG, DECISIONS updated; no certification, no behavior guarantee, no unmeasured performance claim." }
+  },
+  "evaluation": {
+    "status": "NOT RUN",
+    "reason": "No live model/host execution environment is available in this session; the bundled evaluation system runs fixtures and a scorer without model calls by design.",
+    "preparedConditions": {
+      "conditionA": "Original AXON documents at baseline commit fdda73f (snapshot installed at docs/agent-docs).",
+      "conditionB": "Revised AXON documents at this branch tip (same snapshot procedure).",
+      "protocol": "eval/protocol.md paired protocol; record with eval/run-format.md; score with `node eval/score.mjs pairs runs.json baseline axon`.",
+      "variablesHeld": "Model, model version, host, repository snapshot, tasks, tools, permissions, context budget, evaluation criteria unchanged between conditions; only the document snapshot changes.",
+      "taskSelection": "eval/tasks.json + eval/routing-cases.json cover skill selection, mandatory/prohibition/exception interpretation, authorization boundaries, conditional instructions, test-failure handling, completion reporting, resistance to evaluator gaming.",
+      "measurements": "Mandatory-rule violations, security violations, unauthorized actions, skill selection, fabricated evidence, false completion, unnecessary changes, regressions, successful completion, verification correctness, context consumption, execution time, model calls, cost; unavailable values recorded as null."
+    },
+    "preventionOfGaming": "Agents receive no expected answers; acceptance criteria fixed before runs; unsuccessful runs and timeouts retained; results kept in reports/ outside agent context; independent review recommended."
+  },
+  "semanticReview": {
+    "status": "EXECUTED",
+    "method": "Two independent read-only reviewer agents. Review 1 verified HEAD-state self-consistency (policy scope, exception correctness, router links, residual-term scan) but had no shell access for diff comparison. Review 2 compared the complete exported diff (fdda73f..HEAD, 63 Markdown files + tooling) against the change-type allowlist.",
+    "review2Result": "1 blocking violation (SETUP.md passive-to-active rewrite reassigned the authorizing actor to the implementing agent) and 7 minor condition/scope drifts (hedging terms removed where the original supplied no concrete condition).",
+    "correction": "All 8 findings corrected by restoring the original meaning (original actor and original conditions kept); the corresponding passive-voice and ambiguous-expression warnings are recorded as examined and accepted, not silently weakened. Also removed the unused frontmatter-description rule name flagged by the tooling review.",
+    "protectedContent": "legal/compliance-de.md unchanged; CHANGELOG/DECISIONS historical entries untouched except an added dated entry; lessons rows term-only; LICENSE unchanged; all prohibition and threshold text verified intact by review 2.",
+    "reviewOnlyAgent": "No write access; no production code changed by reviewers."
+  },
+  "limitations": [
+    "Automatic language checks are heuristics; warnings are possible problems, not proof of violations; a passing check does not prove ASD-STE100 compliance.",
+    "No licensed copy of the ASD-STE100 dictionary or standard text exists in this environment; the vocabulary layer is the AXON terminology register only, not the official dictionary.",
+    "No tokenizer was available; token counts are bytes/4 estimates, applied identically to baseline and final.",
+    "Groups C-F were partially migrated: terminology and flagged high-priority fixes applied, full sentence-level rewrite of every specialist/stack/testing document was out of this session's verified-change scope; remaining warnings are recorded per rule in reports/warnings-final.json.",
+    "Semicolon-joined compound instructions outside migrated groups remain at warning level (551 at final count) as the highest-volume remaining style debt.",
+    "Passive-voice heuristic flags some legitimate descriptive passives; those were accepted after examination where the sentence is descriptive rather than procedural.",
+    "Agent evaluation was not executed; no agent-behavior improvement is claimed.",
+    "Installer smoke test executed on Windows only; CI covers ubuntu/macos/windows for check-docs and tests."
+  ],
+  "unresolvedDecisions": [
+    "Whether to raise sentence-length above 45 words from error to warning for legacy historical tables (currently satisfied: zero errors).",
+    "Whether groups C-F should receive a full controlled rewrite pass in a follow-up migration with per-group semantic review.",
+    "Whether the paired evaluation should run on a live host/model with maintainer authorization and budget."
+  ],
+  "commands": {
+    "docsCheck": "node scripts/check-docs.mjs",
+    "tests": "node --test",
+    "measurement": "node scripts/measure-docs.mjs reports/output.json"
+  }
+}

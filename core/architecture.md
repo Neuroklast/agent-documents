@@ -13,9 +13,9 @@ composition root → concrete implementations
 ```
 
 - Domain owns pure business rules and does not depend on frameworks, storage or request objects.
-- Application orchestrates use cases; adapters implement external interfaces where justified.
+- Application orchestrates use cases. Adapters implement external interfaces where justified.
 - Simple CRUD may need fewer layers. Do not introduce ports or registries solely to match a diagram.
-- Distinguish compile-time dependencies from runtime calls; avoid cycles and respect public interfaces.
+- Distinguish compile-time dependencies from runtime calls. Avoid cycles and respect public interfaces.
 - Record consequential decisions in [ADRs](../templates/ADR.md).
 
 ## Write/read matrix (CQRS-style)
@@ -26,15 +26,15 @@ composition root → concrete implementations
 | User writes | Route handler/action: authenticate → validate → authorize → mutate → invalidate |
 | Admin writes | Same, plus audit trail and capability check |
 | Cron/jobs | Idempotent, single-flight lease, bounded runtime, logs |
-| Webhooks | Verify signature first; webhook is the source of truth, not the redirect |
+| Webhooks | Verify signature first. The webhook is the source of truth, not the redirect |
 
 - Mutations ALWAYS re-check authorization server-side. A middleware/proxy redirect is a UX gate, not a security gate.
 
 ## Inversion of control (UI)
 
-- Keep leaf components reusable where useful. Use explicit inputs for independent primitives; context and local data access are acceptable when the component's responsibility calls for them.
+- Keep leaf components reusable where useful. Use explicit inputs for independent primitives. Context and local data access are acceptable when the component's responsibility calls for them.
 - Contracts as typed interfaces (`SectionProps`, `AdminPanelProps`, …) so renderers stay swappable.
-- Use a registry only for real shared dispatch; otherwise local explicit code may be simpler.
+- Use a registry only for real shared dispatch. Otherwise local explicit code may be simpler.
 
 ## State
 
@@ -51,17 +51,17 @@ composition root → concrete implementations
 ## SSOT (single source of truth)
 
 - One source per fact: brand name, legal data, limits, routes, cache tags, env schema.
-- Derived values are computed, never duplicated as literals.
+- Compute derived values instead of duplicating them as literals.
 - Config that the UI displays comes from config, not hardcoded strings.
 
 ## Naming & layout
 
 - Group by domain, not by type, once a folder exceeds ~10 files.
-- Tests co-located or in a mirrored `tests/` tree — pick one per repo.
+- Tests co-located or in a mirrored `tests/` tree — pick one per repository.
 - Public surface of a module documented in its index/README.
 
 ## NEVER
 
-- God objects/files; hidden globals; two auth systems; two schema sources; second state library.
-- Framework code in domain logic; business rules in UI components.
+- God objects/files. Hidden globals. Two auth systems. Two schema sources. A second state library.
+- Framework code in domain logic. Business rules in UI components.
 - Feature-specific special cases inside generic layout code (fix the model, not the symptom).

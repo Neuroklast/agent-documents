@@ -1,6 +1,6 @@
 ---
 name: c-realtime
-description: Realtime and safety-critical C/C++ rules for audio DSP, embedded, firmware, and plugin code. Use when a task touches .c/.h/.cpp realtime callbacks, DSP, project-specific safety constraints, plugin state, or native build/CI. Not for host tools, build helpers, or scripts in a web repo.
+description: Realtime and safety-critical C/C++ rules for audio DSP, embedded, firmware, and plugin code. Use when a task touches .c/.h/.cpp realtime callbacks, DSP, project-specific safety constraints, plugin state, or native build/CI. Not for host tools, build helpers, or scripts in a web repository.
 ---
 
 # Skill — C / C++ / Realtime
@@ -13,7 +13,7 @@ If the task is not safety-critical/realtime: close this skill and use normal cod
 
 - NEVER allocate/free/lock/log/copy strings in the realtime callback or anything it calls.
 - ALWAYS prepare sizes and buffers in the prepare/init phase.
-- Control-rate updates for coefficients; per-sample only with proof.
+- Control-rate updates for coefficients; per-sample only with evidence.
 - Cross-thread state: atomics, SPSC rings, POD events. No raw shared pointers.
 - Define a bounded overload/failure behavior that preserves the product's safety and signal contract. Do not assume silence, bypass or a stale sample is universally safe.
 - Retire/replace objects on the message thread, not the audio thread.

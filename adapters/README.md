@@ -10,11 +10,11 @@ AXON is guidance, not a host, model, sandbox or permission manager. The local in
 | Copilot | .github/skills | --copilot | .github/copilot-instructions.md |
 | OpenCode | .opencode/skills | --opencode | AGENTS.md |
 
-The two original layouts remain the default; explicit flags select only those layouts. Prefer one discovery path per host to avoid duplicate IDs. Keep the reference tree at docs/agent-docs. Preserve existing instructions and add a pointer to the local router.
+The two original layouts remain the default. Explicit flags select only those layouts. Prefer one discovery path per host to avoid duplicate IDs. Keep the reference tree at docs/agent-docs. Preserve existing instructions and add a pointer to the local router.
 
 ## Verification status
 
-The collection tests local directory creation and rewritten links, not native discovery, permissions, invocation or model behavior. Verify host versions and actual configuration; record native smoke tests before claiming runtime compatibility. Run read-only probes in a disposable project with no credentials or external MCP connections.
+The collection tests local directory creation and rewritten links. It does not test native discovery, permissions, invocation or model behavior. Verify host versions and actual configuration. Record native smoke tests before claiming runtime compatibility. Run read-only probes in a disposable project with no credentials or external MCP connections.
 
 - [Codex](codex.md)
 - [Claude Code](claude-code.md)

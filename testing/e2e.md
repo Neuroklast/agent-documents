@@ -8,7 +8,7 @@ Load for: Playwright-style end-to-end tests.
 - `workers: 1` when tests share a database or rate limits. Parallel only with full isolation.
 - Every test creates its own entities with a unique prefix (e.g. `e2e-<testId>`) and cleans up unconditionally.
 - NEVER mutate seeded fixtures — they are shared and versioned with the schema.
-- Grants/fixtures/seed scripts are part of the repo, applied before the run.
+- Grants/fixtures/seed scripts are part of the repository, applied before the run.
 
 ## Section-spec contract (mandatory for new routes)
 
@@ -49,7 +49,7 @@ Behavioural tests on top for real interaction (happy path).
 
 ## Coverage tracking
 
-- Keep a coverage file per repo: specs, flows covered, known failures, open questions.
+- Keep a coverage file per repository: specs, flows covered, known failures, open questions.
 - New feature/route → spec in the same change. Changed feature → update assertions to the new intended behavior.
 - Test integrity: [../core/workflow.md](../core/workflow.md).
 

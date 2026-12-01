@@ -40,4 +40,4 @@ Promotion does not delete the row (history stays append-only). After promotion, 
 
 - After any incident, regression, or "that surprised me" moment: add the lesson in the same session.
 - NEVER rewrite or delete history rows; supersede with a new dated row.
-- Project-specific lessons stay in the project repo; only generalized lessons belong here.
+- Project-specific lessons stay in the project repository; only generalized lessons belong here.

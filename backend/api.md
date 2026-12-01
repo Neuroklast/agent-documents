@@ -18,7 +18,7 @@ Paths, JSON shape, methods, status codes, problem+json errors, pagination, and v
 
 ## Validation
 
-- Validate at the boundary with the repo's schema library (one source for client+server where possible).
+- Validate at the boundary with the repository's schema library (one source for client+server where possible).
 - Reject unknown fields where the schema library supports it.
 - NEVER trust client-provided IDs for ownership/tenant — derive from the session.
 

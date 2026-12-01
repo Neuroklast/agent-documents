@@ -142,6 +142,14 @@ const estimates = mdFiles
   .sort((a, b) => b.tokens - a.tokens);
 const total = estimates.reduce((sum, e) => sum + e.tokens, 0);
 
+// --- 6. Language checks (ASD-STE100 writing-rules subset + AXON extensions) --
+// Diagnostics follow the format file/line/column/rule/severity/message/suggestion.
+// Errors merge into the error list above; warnings never fail the run.
+import { runLanguageChecks } from "./language-check.mjs";
+runLanguageChecks(root, rel, () => mdFiles,
+  (message) => errors.push(message),
+  (message) => warnings.push(message));
+
 // --- Report ----------------------------------------------------------------
 console.log(`Checked ${mdFiles.length} markdown files.`);
 console.log(`Estimated tokens: ${total} total, largest:`);

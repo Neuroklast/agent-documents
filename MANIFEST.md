@@ -25,7 +25,12 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 
 | Path | Purpose | Read when |
 | --- | --- | --- |
-| [scripts/check-docs.mjs](scripts/check-docs.mjs) | Validates budgets, skill frontmatter, links, MANIFEST coverage | Docs/CI changes |
+| [scripts/check-docs.mjs](scripts/check-docs.mjs) | Validates budgets, skill frontmatter, links, MANIFEST coverage, language rules | Docs/CI changes |
+| [scripts/language-check.mjs](scripts/language-check.mjs) | Language diagnostics module (STE subset + AXON extensions) | Language-check changes |
+| [scripts/language-check.test.mjs](scripts/language-check.test.mjs) | Regression tests for the language checks | Language-check changes |
+| [scripts/measure-docs.mjs](scripts/measure-docs.mjs) | Inventory and size metrics for language-migration evidence | Baseline or final measurement |
+| [reports/migration-report.json](reports/migration-report.json) | Language-migration evidence: baseline/final metrics, groups, evaluation status, limitations | Reviewing the language migration |
+| [reports/pr-body.md](reports/pr-body.md) | Pull request description for the language migration | Reviewing PR #10 |
 | [scripts/install-skills.mjs](scripts/install-skills.mjs) | Copies `skills/` into `.agents/skills/` and `.claude/skills/` | Adopting skills into a project |
 | [scripts/install-skills.test.mjs](scripts/install-skills.test.mjs) | Installer default and link-rewrite regression tests | Changing skill installation |
 | [examples/hooks/README.md](examples/hooks/README.md) | Deterministic gate hook examples (Claude Code) | Setting up enforcement |
@@ -46,9 +51,16 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 | [core/clean-code.md](core/clean-code.md) | Naming, sizes, errors, dependencies, YAGNI | Writing any code |
 | [core/quality.md](core/quality.md) | Definition of Done, review criteria, coverage, debt register | Review, before done |
 | [core/architecture.md](core/architecture.md) | Layers, IoC, CQRS matrix, module boundaries, SSOT | New modules/features |
-| [core/architecture-quality-programme.md](core/architecture-quality-programme.md) | Phased architecture remediation and acceptance evidence | Repo-wide quality programme |
+| [core/architecture-quality-programme.md](core/architecture-quality-programme.md) | Phased architecture remediation and acceptance evidence | Repository-wide quality programme |
 | [core/regression.md](core/regression.md) | Blast radius, fix≠feature, regression matrix | Bugfixes, refactors |
 | [core/docs-system.md](core/docs-system.md) | Living docs, maintenance matrix, decision log | Every session end |
+| [core/language-standard.md](core/language-standard.md) | Language policy (ASD-STE100 subset + AXON extensions), checker contract | Creating or changing AXON documents |
+## Language
+
+| Path | Purpose | Read when |
+| --- | --- | --- |
+| [language/terminology.json](language/terminology.json) | AXON technical term register | Adding a term; language review |
+| [language/exceptions.json](language/exceptions.json) | Language-check exceptions with reasons | Adding or auditing an exception |
 ## frontend/
 
 | Path | Purpose | Read when |
@@ -137,11 +149,11 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 
 | Path | Purpose | Read when |
 | --- | --- | --- |
-| [stack/nextjs.md](stack/nextjs.md) | App Router, RSC, ISR, proxy, i18n pitfalls | Next.js repos |
-| [stack/supabase.md](stack/supabase.md) | Clients, RLS, schema SSOT, rate limits | Supabase repos |
+| [stack/nextjs.md](stack/nextjs.md) | App Router, RSC, ISR, proxy, i18n pitfalls | Next.js repositories |
+| [stack/supabase.md](stack/supabase.md) | Clients, RLS, schema SSOT, rate limits | Supabase repositories |
 | [stack/cloudflare-r2.md](stack/cloudflare-r2.md) | Keys, signed URLs, CORS, checksums | R2/S3 storage |
-| [stack/typescript.md](stack/typescript.md) | strict, unknown, Zod, imports | TS/JS repos |
-| [stack/cpp-juce.md](stack/cpp-juce.md) | CMake/JUCE, RT contracts, native CI | C++/plugin repos |
+| [stack/typescript.md](stack/typescript.md) | strict, unknown, Zod, imports | TS/JS repositories |
+| [stack/cpp-juce.md](stack/cpp-juce.md) | CMake/JUCE, RT contracts, native CI | C++/plugin repositories |
 
 ## Extended engineering topics
 

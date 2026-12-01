@@ -9,7 +9,7 @@ Start with the requested outcome and the actual project. Use the router to find 
 1. Read [AGENTS.md](AGENTS.md) for the task router and baseline rules.
 2. Inspect the actual project before selecting commands or assumptions.
 3. Load only the documents and skills relevant to the current task.
-4. Use the smallest complete workflow; do not generate planning artifacts for trivial changes.
+4. Use the smallest complete workflow. Do not generate planning artifacts for trivial changes.
 5. Apply applicable project checks, review the result and disclose unverified behavior.
 
 The router links to local files supplied with this collection. Keep their relative paths intact. The collection requires no external service, paid API, runtime hook or secret to supply its instructions. The separate installation script is optional and intended for explicit local installation.

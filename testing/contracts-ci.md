@@ -4,7 +4,7 @@ Load for: CI pipelines, contract scripts, structural gates.
 
 ## Principle
 
-**Structural gates beat prose bans.** If a rule matters, encode it as a script that fails CI — not as a paragraph an agent can ignore.
+**Structural gates beat prose bans.** If a rule matters, encode it as a script that fails CI. Do not leave it as a paragraph an agent can ignore.
 
 ## Contract script patterns
 
@@ -37,7 +37,7 @@ Rules for writing them:
 
 - Require the applicable project checks before merging, such as lint, type checking, unit tests, contract checks or builds.
 - Include suitable secret scanning and security analysis for the project's risk; use existing CI capabilities.
-- Dependency audit: critical blocking, high visible (policy per repo).
+- Dependency audit: critical blocking, high visible (policy per repository).
 - E2E required for PRs touching user flows; deferral only as an explicit, reasoned exception recorded in the PR.
 
 ## OpenAPI contract

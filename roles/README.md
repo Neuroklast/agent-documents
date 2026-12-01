@@ -16,7 +16,7 @@ Load for: delegating work to subagents, defining review boundaries.
 
 - Reviewer, security-auditor, compliance-officer NEVER write production code. They report.
 - A role NEVER approves its own work.
-- Every role reports findings with severity, location (`file:line`), evidence, and recommended action; findings are actionable, not vague ("validate input" → "route X accepts unbounded `q`, cap at 200 chars").
+- Every role reports findings with severity, location (`file:line`), evidence, and recommended action. Findings are actionable, not vague: "validate input" → "route X accepts unbounded `q`, cap at 200 chars".
 
 ## Wiring (OpenCode)
 

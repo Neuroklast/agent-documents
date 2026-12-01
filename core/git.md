@@ -4,18 +4,18 @@ Load for: branches, commits, PRs, worktrees, hooks.
 
 ## Branches
 
-- Branch from `main` (or the repo's default). Short-lived, kebab-case: `feat/x`, `fix/y`, `docs/z`, `chore/w`.
-- NEVER commit directly to `main` when the repo uses PR flow.
+- Branch from `main` (or the repository's default). Short-lived, kebab-case: `feat/x`, `fix/y`, `docs/z`, `chore/w`.
+- NEVER commit directly to `main` when the repository uses PR flow.
 - Clean up merged branches only in accordance with the repository's policy and permissions.
 
 ## Commits
 
 - One purpose per commit. Fix ≠ feature. Refactor separate from behavior change.
 - Message: imperative mood, concise subject ≤ 72 chars, optional body with *why*.
-- Conventional Commits where the repo uses them: `feat:`, `fix:`, `refactor:`, `docs:`, `test:`, `chore:`.
-- NEVER commit secrets, `.env*`, credentials, large binaries, or build artifacts (unless repo convention requires them).
+- Conventional Commits where the repository uses them: `feat:`, `fix:`, `refactor:`, `docs:`, `test:`, `chore:`.
+- NEVER commit secrets, `.env*`, credentials, large binaries, or build artifacts (unless repository convention requires them).
 - NEVER commit commented-out code or debug logging.
-- NEVER `git add -A` blindly; stage only intended files.
+- NEVER `git add -A` blindly. Stage only intended files.
 - NEVER `--no-verify`. If a hook fails, fix the cause.
 
 ## Pull requests
@@ -42,11 +42,11 @@ Load for: branches, commits, PRs, worktrees, hooks.
 
 ## Hooks
 
-- Fix hook failures; never bypass them.
-- Pre-commit: lint + format on staged files; typecheck where fast enough.
+- Fix hook failures. Never bypass them.
+- Pre-commit: lint + format on staged files. Typecheck where fast enough.
 - Pre-push: typecheck + focused tests.
-- Hook scripts MUST be committed and reviewable (no hidden local-only magic).
+- Commit hook scripts so they stay reviewable (no hidden local-only magic).
 
 ## Tags & releases
 
-See [../checklists/release.md](../checklists/release.md). Tags are annotated (`vX.Y.Z`) and immutable once pushed.
+See [../checklists/release.md](../checklists/release.md). Create annotated tags (`vX.Y.Z`). Never change a pushed tag.

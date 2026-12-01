@@ -51,7 +51,7 @@ For normal sessions start with [AGENTS.md](AGENTS.md) or the portable [SKILL.md]
 
 ## Evidence
 
-Run `node scripts/check-docs.mjs` and `node --test` to verify the collection. See [evaluation](eval/README.md) for the executable pilot scoring tools and limitations. No measured superiority over another guidance system is claimed.
+Run `node scripts/check-docs.mjs` and `node --test` to verify the collection. The documentation check includes language checks: deterministic violations (for example sentences over 45 words or a broken terminology register) fail with exit code 1, and uncertain language findings are reported as warnings that never fail the run. See the [language standard](core/language-standard.md) for the applied ASD-STE100 writing-rules subset, the [terminology register](language/terminology.json) and the [exception process](language/exceptions.json). Automatic checks find possible problems; they do not prove compliance or correct agent behavior. See [evaluation](eval/README.md) for the executable pilot scoring tools and limitations. No measured superiority over another guidance system is claimed.
 
 ## Rights
 

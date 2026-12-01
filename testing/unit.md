@@ -5,7 +5,7 @@ Load for: unit/component tests (Vitest/Jest style).
 ## Conventions
 
 - Node environment for logic; jsdom/happy-dom only for DOM tests.
-- Co-located tests (`*.test.ts[x]`) or a mirrored `tests/` tree — one convention per repo.
+- Co-located tests (`*.test.ts[x]`) or a mirrored `tests/` tree — one convention per repository.
 - Test names describe behavior: `returns 409 when a draft already exists`.
 - One behavior per test; arrange/act/assert readable without comments.
 

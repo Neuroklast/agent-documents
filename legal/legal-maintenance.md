@@ -4,7 +4,7 @@ Load for: any change touching data processing, cookies, third parties, PII, or l
 
 ## Principle
 
-Legal texts are code artifacts: they live in the repo, are reviewed like code, and MUST match the actual implementation (TTLs, cookie names, processors, storage types).
+Legal texts are code artifacts: they live in the repository, are reviewed like code, and MUST match the actual implementation (TTLs, cookie names, processors, storage types).
 
 ## Trigger table
 
@@ -14,8 +14,8 @@ Legal texts are code artifacts: they live in the repo, are reviewed like code, a
 | New third-party tool / embed / CDN | Processor check (DPA/SCC, region), privacy entry, consent path |
 | New PII field / upload | Purpose, legal basis, retention; forms notice |
 | New export / public API | Check DSGVO relevance (data portability, third-party access) |
-| New newsletter / marketing | Consent proof, double opt-in, unsubscribe |
-| New payment flow | Processor entry, invoice law check (§ 14/§ 19 UStG) |
+| New newsletter / marketing | Consent evidence, double opt-in, unsubscribe |
+| New payment flow | Processor entry, invoice-law check (§ 14/§ 19 UStG) |
 | Hosting / backup / subprocessor change | Processor list + region check |
 | New public page | Impressum/privacy reachable from it |
 | Removal of a tool | Remove from privacy policy + inventory |

@@ -7,7 +7,7 @@ description: Convert an agreed product outcome into small verifiable changes wit
 Work inside the existing repository and use its tracker and CI if available. If acceptance is unclear, start with [requirements clarity](../requirements-clarity/SKILL.md). The unit of progress is a verified outcome, not a generated document or a volume of code.
 
 ## Shape increments
-- Divide the work by observable behavior; every increment has a goal, acceptance examples, dependencies and a proof method.
+- Divide the work by observable behavior. Every increment has a goal, acceptance examples, dependencies and an evidence method.
 - Prioritize unknowns and irreversible decisions before implementation; use bounded experiments for uncertain feasibility.
 - Preserve a single source of status and track cross-increment dependencies. Prefer independently reviewable changes.
 

@@ -1,6 +1,6 @@
 ---
 name: frontend-ui
-description: Primary implementation workflow for user-facing interfaces, components, pages, forms, dialogs and UI states. Use for building or changing UI; select specialists only as needed.
+description: Primary implementation workflow for user-facing interfaces, components, pages, forms, dialogs and UI states. Use for building or changing UI; select only the specialists the task needs.
 ---
 
 # Frontend UI

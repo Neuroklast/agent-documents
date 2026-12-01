@@ -11,7 +11,7 @@ Load for: scroll behavior, overlays, carousels, video scrubbing, z-index.
 5. **Wide table** → horizontal scroll wrapper with `overflow-x-auto overflow-y-clip` — never plain `overflow-x-auto` alone.
 6. **Carousel/Swiper** → keep vertical wheel on the page; horizontal drag/axis-aware wheel for slides (`touch-action: pan-y`). NEVER blanket-prevent on the whole widget.
 7. **Modal body / real nested vertical scrollport** → a bounded native scroll region; opt out of custom scroll interception only if needed. NEVER use prevent because "the component is heavy".
-8. **After any scroll change** → run the repo's scroll contract check ([../testing/contracts-ci.md](../testing/contracts-ci.md)).
+8. **After any scroll change** → run the repository's scroll contract check ([../testing/contracts-ci.md](../testing/contracts-ci.md)).
 
 ## Scroll-prevent contract
 
@@ -52,4 +52,4 @@ Scroll-bound video is implemented per [../skills/video-scrubbing/SKILL.md](../sk
 
 - Ensure hidden responsive panels do not intercept input, allocate unnecessary resources or lose important state. Choose conditional mounting when appropriate.
 - Toolbars compact with overflow menu on mobile, not wrapped icon walls.
-- Run the repo's mobile-layout contract check after changes.
+- Run the repository's mobile-layout contract check after changes.

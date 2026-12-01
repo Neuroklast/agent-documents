@@ -1,6 +1,6 @@
 # Skills
 
-Load on demand from [AGENTS.md](../AGENTS.md). `SKILL.md` frontmatter defines each trigger.
+Load when needed from [AGENTS.md](../AGENTS.md). `SKILL.md` frontmatter defines each trigger.
 
 | Skill | Use |
 | --- | --- |
