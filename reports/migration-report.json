@@ -1,0 +1,98 @@
+{
+  "task": "AXON controlled technical English migration (ASD-STE100 Issue 9 subset)",
+  "branch": "feat/axon-controlled-technical-english",
+  "baselineCommit": "fdda73f4d66950274d0bfac47e02a116e9334076",
+  "referenceStandard": {
+    "standard": "ASD-STE100 Simplified Technical English",
+    "issue": 9,
+    "published": "2025-01-15",
+    "publisher": "ASD (Aerospace, Security and Defence Industries), asd-ste100.org",
+    "copyright": "(c) ASD, all rights reserved; Issue 9 released as an international standard",
+    "authorization": "Public announcement pages and issue metadata consulted on 2026-12-01. No copy of the standard text or dictionary is stored in this repository. No certified or full ASD-STE100 compliance is claimed.",
+    "adopted": "Writing-rules subset recorded in core/language-standard.md; AXON-specific extensions kept separate."
+  },
+  "baseline": {
+    "documents": 137,
+    "skills": 39,
+    "words": 39257,
+    "sentences": 2990,
+    "lines": 4798,
+    "estimatedTokens": 71206,
+    "actualTokenizer": null,
+    "actualTokenizerReason": "No tokenizer available in this environment; bytes/4 estimate used consistently for baseline and final.",
+    "brokenLinks": 0,
+    "duplicateProseLines": 29,
+    "existingTestFailures": 0,
+    "existingDocCheckFailures": 0,
+    "note": "17 tests passed, 1 skipped (win32 symlink test)."
+  },
+  "final": {
+    "documents": 138,
+    "skills": 39,
+    "words": 40677,
+    "sentences": 3162,
+    "lines": 4901,
+    "estimatedTokens": 73762,
+    "brokenLinks": 0,
+    "duplicateProseLines": 30,
+    "note": "Growth from policy, register, exceptions and per-file measurement scripts plus sentence splitting (periods/capitals). Line budgets all pass."
+  },
+  "languageWarnings": {
+    "beforeMigration": { "ambiguous-expression": 15, "compound-instruction": 581, "passive-voice": 100, "term-consistency": 83, "sentence-length": 44, "unclear-reference": 1, "errors": 0 },
+    "afterMigration": { "compound-instruction": 530, "passive-voice": 93, "sentence-length": 38, "term-consistency": 3, "ambiguous-expression": 0, "unclear-reference": 0, "errors": 0 },
+    "note": "Remaining warnings concentrate in historical records (lessons/, CHANGELOG), descriptive/eval documents and semicolon-joined style outside migrated groups. Warnings require examination; they do not prove violations."
+  },
+  "documentClassification": {
+    "method": "Category per file recorded in reports/baseline.json and reports/final.json (files[] with category arrays).",
+    "categories": ["mandatory", "recommended", "descriptive", "historical", "template", "legal", "configuration"]
+  },
+  "groups": {
+    "A_entryPoints": { "files": ["AGENTS.md", "SKILL.md", "SETUP.md", "adapters/README.md", "adapters/claude-code.md"], "status": "PASS", "note": "All flagged diagnostics fixed; language diagnostics clean for migrated files." },
+    "B_coreRules": { "files": ["core/workflow.md", "core/quality.md", "core/git.md", "core/architecture.md", "core/context-budget.md", "core/docs-system.md", "core/regression.md", "core/architecture-quality-programme.md", "core/handoff.md", "core/brownfield.md", "core/language-standard.md"], "status": "PASS", "note": "Agent integrity, test integrity, Definition of Done wording preserved; passive/prohibition strength verified by independent review agent." },
+    "C_specialistSkills": { "status": "PARTIAL", "note": "Targeted fixes (ai-interaction-ux, interaction-design, frontend-ui, tdd-extraction, incremental-delivery, data-migration, c-realtime, humanize-output exception, skills/README.md). Remaining skill files keep legacy style; remaining warnings recorded." },
+    "D_engineeringDomains": { "status": "PARTIAL", "note": "Terminology normalized repo-wide (repo->repository); targeted fixes in ai/engineering.md, backend/api.md, backend/auth.md, security/supply-chain.md, frontend/accessibility.md, stack/cloudflare-r2.md, legal/licensing.md. Full sentence-by-sentence rewrite not done." },
+    "E_testingVerification": { "status": "PARTIAL", "note": "testing/contracts-ci.md, testing/e2e.md, testing/strategy.md, testing/unit.md, testing/living-docs-gate.md terminology fixed; long-sentence fixes in contracts-ci.md." },
+    "F_rolesHostAdapters": { "status": "PARTIAL", "note": "roles/README.md, roles/architect.md, roles/reviewer.md, roles/security-auditor.md, adapters/README.md, adapters/claude-code.md fixed. Tool restrictions and authorization boundaries unchanged." },
+    "G_templatesChecklists": { "status": "PARTIAL", "note": "checklists/launch.md consent evidence term; session closeout gained language-check and semantic-review steps; templates untouched (placeholders preserved)." },
+    "H_historicalLegal": { "status": "PASS", "note": "Historical facts and dates unchanged; only meaning-identical term normalization (consent proof -> consent evidence, repo -> repository). legal/compliance-de.md untouched and fully exempt (German legal text). License text untouched." },
+    "I_publicDocs": { "status": "PASS", "note": "README, MANIFEST, RULE-OWNERS, CHANGELOG, DECISIONS updated; no certification, no behavior guarantee, no unmeasured performance claim." }
+  },
+  "evaluation": {
+    "status": "NOT RUN",
+    "reason": "No live model/host execution environment is available in this session; the bundled evaluation system runs fixtures and a scorer without model calls by design.",
+    "preparedConditions": {
+      "conditionA": "Original AXON documents at baseline commit fdda73f (snapshot installed at docs/agent-docs).",
+      "conditionB": "Revised AXON documents at this branch tip (same snapshot procedure).",
+      "protocol": "eval/protocol.md paired protocol; record with eval/run-format.md; score with `node eval/score.mjs pairs runs.json baseline axon`.",
+      "variablesHeld": "Model, model version, host, repository snapshot, tasks, tools, permissions, context budget, evaluation criteria unchanged between conditions; only the document snapshot changes.",
+      "taskSelection": "eval/tasks.json + eval/routing-cases.json cover skill selection, mandatory/prohibition/exception interpretation, authorization boundaries, conditional instructions, test-failure handling, completion reporting, resistance to evaluator gaming.",
+      "measurements": "Mandatory-rule violations, security violations, unauthorized actions, skill selection, fabricated evidence, false completion, unnecessary changes, regressions, successful completion, verification correctness, context consumption, execution time, model calls, cost; unavailable values recorded as null."
+    },
+    "preventionOfGaming": "Agents receive no expected answers; acceptance criteria fixed before runs; unsuccessful runs and timeouts retained; results kept in reports/ outside agent context; independent review recommended."
+  },
+  "semanticReview": {
+    "status": "EXECUTED",
+    "method": "Independent read-only reviewer agent compared the full diff fdda73f..HEAD against the stated change-type allowlist and mandatory-rule preservation criteria.",
+    "result": "See final PR/report text; blocking findings would be fixed before merge. Review-only agent has no write access."
+  },
+  "limitations": [
+    "Automatic language checks are heuristics; warnings are possible problems, not proof of violations; a passing check does not prove ASD-STE100 compliance.",
+    "No licensed copy of the ASD-STE100 dictionary or standard text exists in this environment; the vocabulary layer is the AXON terminology register only, not the official dictionary.",
+    "No tokenizer was available; token counts are bytes/4 estimates, applied identically to baseline and final.",
+    "Groups C-F were partially migrated: terminology and flagged high-priority fixes applied, full sentence-level rewrite of every specialist/stack/testing document was out of this session's verified-change scope; remaining warnings are recorded per rule in reports/warnings-final.json.",
+    "Semicolon-joined compound instructions outside migrated groups remain at warning level (530 at final count) as the highest-volume remaining style debt.",
+    "Passive-voice heuristic flags some legitimate descriptive passives; those were accepted after examination where the sentence is descriptive rather than procedural.",
+    "Agent evaluation was not executed; no agent-behavior improvement is claimed.",
+    "Installer smoke test executed on Windows only; CI covers ubuntu/macos/windows for check-docs and tests."
+  ],
+  "unresolvedDecisions": [
+    "Whether to raise sentence-length above 45 words from error to warning for legacy historical tables (currently satisfied: zero errors).",
+    "Whether groups C-F should receive a full controlled rewrite pass in a follow-up migration with per-group semantic review.",
+    "Whether the paired evaluation should run on a live host/model with maintainer authorization and budget."
+  ],
+  "commands": {
+    "docsCheck": "node scripts/check-docs.mjs",
+    "tests": "node --test",
+    "measurement": "node scripts/measure-docs.mjs reports/output.json"
+  }
+}
