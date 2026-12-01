@@ -35,7 +35,7 @@ These rules are AXON-specific. Do not describe them as official STE rules.
 
 | Extension | Requirement |
 | --- | --- |
-| Instruction strength | Keep the strength of each original instruction: direct command for mandatory actions, negative command for prohibitions, condition for conditional instructions, explicit marking for optional actions and recommendations. Do not move an instruction between strength classes. |
+| Instruction strength | Keep the strength class of each original instruction. Use a direct command for a mandatory action, a negative command for a prohibition and a condition for a conditional instruction. Mark optional actions and recommendations explicitly. Do not move an instruction between strength classes. |
 | Rule priority | Security, correctness, authorization and verification invariants outrank suggested defaults; the task router states the order. |
 | Completion | State the completion condition, the required evidence and the required tests. Do not make completion depend only on an agent statement. If a required check fails or cannot run, report that fact. |
 | Evidence | Report actual results. Record unavailable measurements as null, not as zero. |
@@ -56,7 +56,7 @@ Entry point: `node scripts/check-docs.mjs`. The module is `scripts/language-chec
 
 | Level | Rules | Effect |
 | --- | --- | --- |
-| Error | `sentence-length` over 45 words, register format, duplicate register entries, exception format, exception file and check references | Fails the check (exit code 1) |
+| Error | `sentence-length` over 45 words. Register format. Duplicate register entries. Exception format. Exception file and check references | Fails the check (exit code 1) |
 | Warning | `sentence-length` over 25 words, `frontmatter-description`, `ambiguous-expression`, `passive-voice`, `compound-instruction`, `term-consistency`, `unclear-reference`, `unclosed-fence` | Requires examination; never fails the run |
 
 - Each diagnostic has the fields file, line, column, rule, severity, message, suggestion.

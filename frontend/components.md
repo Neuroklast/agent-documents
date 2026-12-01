@@ -32,7 +32,7 @@ Load for: creating or changing components.
 
 ## Styling
 
-- Use the repo's class utility (`cn()` or equivalent) for conditional classes; NEVER manual string concatenation of classes.
+- Use the repository's class utility (`cn()` or equivalent) for conditional classes; NEVER manual string concatenation of classes.
 - Tokens only ([design.md](design.md)). No inline styles except for dynamic values that cannot be expressed as classes.
 - State via attributes (`data-state`, `data-selected`) so styling stays declarative.
 
@@ -45,5 +45,5 @@ Load for: creating or changing components.
 ## Testing
 
 - Shared primitives get behavior tests (open/close, keyboard, disabled).
-- Visual regression only where the repo has a stable, seeded setup — otherwise manual QA evidence.
+- Visual regression only where the repository has a stable, seeded setup — otherwise manual QA evidence.
 - See [../testing/strategy.md](../testing/strategy.md).

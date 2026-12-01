@@ -35,7 +35,7 @@ assignees: ""
 ## Priority
 
 - [ ] Nice to have
-- [ ] Significantly improves a real workflow
+- [ ] Improves a real workflow (state the workflow and the improvement)
 - [ ] Blocker for intended use
 
 ## Out of scope

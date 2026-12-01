@@ -4,7 +4,7 @@
     "pos": "noun",
     "definition": "Software system that reads instructions and performs engineering tasks with tools.",
     "permittedForms": ["agents"],
-    "avoidTerms": ["bot", "assistant"],
+    "avoidTerms": ["assistant"],
     "category": "agent",
     "reason": "Core subject of AXON; one name prevents ambiguity with generic assistant products."
   },
@@ -58,7 +58,7 @@
     "pos": "noun",
     "definition": "Additional skill loaded for one aspect of a task.",
     "permittedForms": ["specialists"],
-    "avoidTerms": ["expert"],
+    "avoidTerms": [],
     "category": "process",
     "reason": "Limits the number of loaded documents per task."
   },
@@ -67,7 +67,7 @@
     "pos": "noun",
     "definition": "Instruction that an agent must apply or examine.",
     "permittedForms": ["rules"],
-    "avoidTerms": ["law"],
+    "avoidTerms": [],
     "category": "process",
     "reason": "Rule ownership lives in RULE-OWNERS.md; one term prevents drift."
   },
@@ -76,7 +76,7 @@
     "pos": "noun",
     "definition": "Condition that the project, the host or the user sets for the work.",
     "permittedForms": ["requirements"],
-    "avoidTerms": ["demand"],
+    "avoidTerms": [],
     "category": "process",
     "reason": "Verification and completion depend on an unambiguous term."
   },
@@ -157,7 +157,7 @@
     "pos": "noun",
     "definition": "Text and files an agent holds in memory during a session.",
     "permittedForms": [],
-    "avoidTerms": ["memory"],
+    "avoidTerms": [],
     "category": "agent",
     "reason": "Context budgets control loading; a second name invites confusion."
   },
@@ -229,9 +229,9 @@
     "pos": "noun",
     "definition": "Granted right to use a tool or to access data.",
     "permittedForms": ["permissions"],
-    "avoidTerms": ["privilege"],
+    "avoidTerms": [],
     "category": "security",
-    "reason": "Least-privilege rules need a single stable noun."
+    "reason": "Least-privilege rules need a single stable noun; \"least privilege\" is the approved security term."
   },
   {
     "term": "authorization",

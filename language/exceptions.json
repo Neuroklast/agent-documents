@@ -6,5 +6,13 @@
     "scope": "complete file",
     "reviewer": "maintainer",
     "reviewCondition": "Re-examine when the file changes; the exemption covers the legal text only, not new English prose added to it."
+  },
+  {
+    "file": "skills/humanize-output/SKILL.md",
+    "check": "term-consistency",
+    "reason": "The skill teaches avoiding specific words; its replacement table intentionally lists \"Utilize\" and \"leverage\" as words to replace.",
+    "scope": "word-replacement table",
+    "reviewer": "maintainer",
+    "reviewCondition": "Re-examine when the table changes; remove the exception if the listed words change to terms outside the register."
   }
 ]

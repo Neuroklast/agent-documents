@@ -10,7 +10,7 @@ description: Map an unfamiliar or cross-cutting codebase before planning changes
 2. Trace the requested behavior from entry point through domain, persistence and external adapters. Locate existing tests, owners, contracts and ADRs. Read only relevant paths; ignore generated, vendor and secret material.
 3. Record source-of-truth boundaries, actual commands, supported platforms, deployment shape, risk areas and unknowns with file references. Distinguish verified facts from guesses.
 4. Identify impacted packages, consumers and compatibility constraints. For legacy changes consult [brownfield](../../core/brownfield.md); for workspaces consult [monorepos](../../core/monorepo.md).
-5. Return a compact project map and next action, not a speculative architecture or a full repo dump.
+5. Return a compact project map and next action, not a speculative architecture or a full repository dump.
 
 ## Exit evidence
 

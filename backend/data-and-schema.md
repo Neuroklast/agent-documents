@@ -63,7 +63,7 @@ Load for: schema changes, queries, migrations, seeds.
 - [ ] `CREATE TABLE IF NOT EXISTS` + constraints + FK actions.
 - [ ] Indexes (FKs, filters).
 - [ ] RLS enabled + deny-all default + explicit policies.
-- [ ] Types regenerated; Zod/schema mapping if the repo uses one.
+- [ ] Types regenerated; Zod/schema mapping if the repository uses one.
 - [ ] Service/API layer updated.
 - [ ] Admin/public surfaces wired.
 - [ ] Tests: happy path, empty, denied.

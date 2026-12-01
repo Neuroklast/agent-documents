@@ -35,7 +35,7 @@ Every mutation re-checks authorization server-side. NEVER rely on redirects, hid
 
 - Service-role keys are server-only, never in client bundles, never logged.
 - Privileged clients require: membership/auth check first, then explicit field allowlist on writes (never raw request body).
-- Privileged writes are reserved for system paths (admin ops, cron, webhooks, notifications) — user writes use the user's own context where the stack supports RLS.
+- Reserve privileged writes for system paths (admin ops, cron, webhooks, notifications). User writes use the user's own context where the stack supports RLS.
 - NEVER bypass RLS as a convenience; document each bypass with a reason.
 
 ## Dual auth (Bearer + cookie)

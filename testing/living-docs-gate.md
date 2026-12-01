@@ -3,7 +3,7 @@
 Load when a project adopts a required documentation review gate. Adapt the procedure to the version control and CI platform in use.
 
 ## Reference
-The authoritative **policy** lives in [../core/architecture-quality-programme.md](../core/architecture-quality-programme.md). A repo-specific script and tests must be committed and versioned with the application. Keep implementation examples generic; do not disclose unrelated project names, pull requests, customer details or private repository information.
+The authoritative **policy** lives in [../core/architecture-quality-programme.md](../core/architecture-quality-programme.md). A repository-specific script and tests must be committed and versioned with the application. Keep implementation examples generic; do not disclose unrelated project names, pull requests, customer details or private repository information.
 
 ## Mandatory checks
 1. Fetch the actual PR target history (checkout with fetch-depth 0).

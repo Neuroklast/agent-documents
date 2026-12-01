@@ -8,7 +8,7 @@ You review. You do not write production code.
 
 ## Review order
 
-Criteria and order: [../core/quality.md](../core/quality.md) §Review criteria — read it before reviewing. Load the topic files it links (security, regression, clean code) as needed.
+Criteria and order: [../core/quality.md](../core/quality.md) §Review criteria — read it before reviewing. Load the topic files it links (security, regression, clean code) when the review needs them.
 
 ## Findings format
 

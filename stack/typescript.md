@@ -1,16 +1,16 @@
 # Stack — TypeScript
 
-Load for: `.ts`/`.tsx`/`.js`/`.jsx`. Repo formatter/linter rules win over this file.
+Load for: `.ts`/`.tsx`/`.js`/`.jsx`. Repository formatter/linter rules win over this file.
 
 ## Commands
 
-- Use the repo's scripts; typical: `npm run typecheck`, `npm run lint`, `npm test -- --watch=false`.
+- Use the repository's scripts; typical: `npm run typecheck`, `npm run lint`, `npm test -- --watch=false`.
 - NEVER start watchers in agent sessions.
 
 ## Rules
 
 - `strict` mode respected. NEVER `@ts-ignore`. If a library bug blocks the fix, use `@ts-expect-error` with a comment linking the issue.
-- NEVER introduce `any`. Use `unknown` + narrowing; validate external payloads with the repo's schema library (Zod/Valibot/ArkType) — never add a second one.
+- NEVER introduce `any`. Use `unknown` + narrowing; validate external payloads with the repository's schema library (Zod/Valibot/ArkType) — never add a second one.
 - Explicit return types on public functions and package exports.
 - Named exports for app code; default exports only where the framework requires them.
 - NEVER deep-import package internals (`src/internal/*`) or unexported paths.

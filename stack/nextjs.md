@@ -1,6 +1,6 @@
 # Stack — Next.js (App Router)
 
-Load for: Next.js repos. Core rules stay in `core/`, `frontend/`, `backend/`.
+Load for: Next.js repositories. Core rules stay in `core/`, `frontend/`, `backend/`.
 
 ## Rendering
 
@@ -35,7 +35,7 @@ Load for: Next.js repos. Core rules stay in `core/`, `frontend/`, `backend/`.
 - Framework config (`next.config.*`) mirrors security headers where the platform requires; add a parity test.
 - Generated files (embedded assets, catalogs) excluded from source globs.
 - Watch for stale `.tsbuildinfo` and `.next` when diagnosing type/build errors.
-- Image optimization: use the framework's image component with the repo's URL helper; remote patterns configured for the storage host.
+- Image optimization: use the framework's image component with the repository's URL helper; remote patterns configured for the storage host.
 
 ## i18n
 

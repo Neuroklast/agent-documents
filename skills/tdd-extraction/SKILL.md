@@ -25,7 +25,7 @@ Derive the smallest failing test from the intended behavior, watch it fail, then
 - One contract per test; name tests after behavior, not implementation.
 - Prefer few named asserts over assertion spam in loops.
 - If the bug is in shared code, add the test at the shared layer AND verify one consumer.
-- If a test cannot be written (UI timing, hardware, third party): document the manual proof (steps + expected result) instead.
+- If a test cannot be written (UI timing, hardware, third party): document the manual evidence (steps + expected result) instead.
 - Test integrity (never weaken or skip a test to go green): [../../core/workflow.md](../../core/workflow.md).
 - NEVER write the test after the implementation "to save time" — you lose the failure signal.
 

@@ -43,7 +43,7 @@ Load for: tokens, color, typography, spacing, themes, motion policy.
 - Use the project's motion preferences, with a reduced-motion option where appropriate. Essential feedback must remain understandable without animation.
 - Honor the operating system's reduced-motion setting and explicit user preferences. Do not re-enable decorative motion implicitly.
 - Motion must be interruptible; no animation blocks input.
-- One motion system per repo; do not stack two animation runtimes on the same element.
+- One motion system per repository; do not stack two animation runtimes on the same element.
 
 ## Brand assets
 

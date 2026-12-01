@@ -11,7 +11,7 @@ Load for: ISR, cache layers, invalidation, TTLs.
 | Full route / ISR | Public pages | Revalidate path + tag together |
 | CDN / edge | Static assets, cacheable public responses | Deploy / purge |
 
-- Use the stack's existing cache primitives. NEVER introduce a cache service the repo does not already run.
+- Use the stack's existing cache primitives. NEVER introduce a cache service the repository does not already run.
 
 ## Rules
 

@@ -5,7 +5,7 @@ Load for: adding dependencies, assets, fonts, or changing the project license.
 ## Project license
 
 - The project license is a business decision — NEVER change it without explicit human approval.
-- `UNLICENSED`/proprietary repos: no public distribution assumptions; check contribution terms.
+- `UNLICENSED`/proprietary repositories: no public distribution assumptions; check contribution terms.
 - BSL/AGPL and similar: note the change date/version (BSL converts over time); document obligations.
 
 ## Dependency licenses
@@ -24,7 +24,7 @@ Load for: adding dependencies, assets, fonts, or changing the project license.
 
 ## Assets
 
-- Fonts: self-host or license properly; record license in the repo.
+- Fonts: self-host them or hold a valid license. Record the license in the repository.
 - Images/icons/music: license + source documented; no scraped assets.
 - 3D models, samples, presets: usage rights recorded (especially for commercial products).
 

@@ -1,8 +1,8 @@
 # Durable handoff and resumption
 
-Use when switching sessions, agents, worktrees or handing off incomplete work. Extend the existing task record; do not create a permanent duplicate memory system.
+Use when switching sessions, agents, worktrees or handing off incomplete work. Extend the existing task record. Do not create a permanent duplicate memory system.
 
-Record the authorized objective, constraints, base/current revision, branch, working-tree state, completed changes, current acceptance criteria, actual commands/results, failed hypotheses, remaining risks, and the next concrete action. Link to canonical decisions and relevant source paths, not copied conversations or credentials.
+Record the authorized objective, constraints, base/current revision, branch, working-tree state and completed changes. Record current acceptance criteria, actual commands and results, failed hypotheses, remaining risks and the next concrete action. Link to canonical decisions and relevant source paths, not copied conversations or credentials.
 
 On resume, compare the record with current Git/source/tests. Detect drift, concurrent changes and stale assumptions; preserve user edits. Reverify decisive claims when revisions or environment differ. Resolve scope conflicts before writing.
 

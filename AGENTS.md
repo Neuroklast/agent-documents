@@ -7,37 +7,37 @@ Load this file first. Read **only** topic files relevant to the task. [MANIFEST.
 - Read project manifests and lockfiles before choosing install, build or test commands.
 - Make the smallest **complete** change. No speculative features, unrelated refactors or reformatting.
 - Do not invent project facts, package managers, APIs or test results.
-- Never expose credentials; keep least-privilege tool access.
+- Never expose credentials. Use least-privilege tool access.
 - No destructive migrations, production deployment, history rewrite, force-push to shared branches or secret rotation without explicit approval.
 - No disabled checks to silence failures (`as any`, `@ts-ignore`, broad lint disables, skipped tests).
-- Never claim success with failing or unexecuted checks; report what is unverified.
+- Never claim success with failing or unexecuted checks. Report what you did not verify.
 - Integrity before completion: never game acceptance criteria, tests, metrics, errors or evidence. No fabricated results, concealed failures, task-specific hardcoding or unauthorized weakening of safeguards. A truthful partial result is preferable to false success. Apply [agent integrity](core/workflow.md#agent-integrity) when implementing, delegating, verifying or encountering blockers.
 
 ## Apply guidance to the project
 
-Use the existing project's architecture, conventions, tools, supported platforms and release policy. General rules protect correctness, security and verification; topic defaults are recommendations when compatible with the project. Stack adapters apply only to technologies actually present. Do not impose a personal preference, new framework, service, folder structure, CI job or deployment action without a task-specific reason and the necessary approval. If guidance conflicts, preserve the user's authorized scope and applicable security/legal constraints; explain material conflicts rather than silently changing policy.
+Use the existing project's architecture, conventions, tools, supported platforms and release policy. General rules protect correctness, security and verification. Topic defaults are recommendations when compatible with the project. Stack adapters apply only to technologies actually present. Do not impose a personal preference, new framework, service, folder structure, CI job or deployment action without a task-specific reason and the necessary approval. If guidance conflicts, preserve the user's authorized scope and applicable security/legal constraints. Explain material conflicts rather than changing policy silently.
 
 ## Load contract
 
-For cross-boundary, ambiguous or high-risk work, use a short [load contract](skills/load-contract/SKILL.md). Skip a written contract for obvious small tasks. Choose one primary and up to two specialists per stage; expand only for a concrete risk or missing decision.
+For cross-boundary, ambiguous or high-risk work, use a short [load contract](skills/load-contract/SKILL.md). Skip a written contract for obvious small tasks. Choose one primary and up to two specialists per stage. Expand only for a concrete risk or missing decision.
 
 
 ## Resolve rule conflicts
 
-Security, correctness, authorization and verification invariants outrank suggested defaults. Apply conditional stack guidance only to verified project capabilities. Project-specific decisions belong in the target project. Historical lessons are evidence, not current rule authority; when they conflict, use the canonical topic. The [ownership index](RULE-OWNERS.md) is for maintainers.
+Security, correctness, authorization and verification invariants outrank suggested defaults. Apply conditional stack guidance only to verified project capabilities. Project-specific decisions belong in the target project. Historical lessons are evidence, not current rule authority. When they conflict, use the canonical topic. The [ownership index](RULE-OWNERS.md) is for maintainers.
 
 ## Task router
 
-Choose the primary workflow once; add specialist guidance only when needed. Follow links on demand and do not restart a workflow merely because a reference links back to it. Read-only tasks do not trigger coding, commits or deployment.
+Choose the primary workflow once. Add specialist guidance only when the task needs it. Follow links when the task needs them. Do not restart a workflow merely because a reference links back to it. Read-only tasks do not trigger coding, commits or deployment.
 | When | Load |
 | --- | --- |
-| Workflow / context decisions | [Workflow](core/workflow.md), [Context budget](core/context-budget.md); [Clean code](core/clean-code.md) when needed |
+| Workflow / context decisions | [Workflow](core/workflow.md), [Context budget](core/context-budget.md) and, when needed, [Clean code](core/clean-code.md) |
 | Small feature or fix | [Plan first](skills/plan-first/SKILL.md), [Regression](core/regression.md), [TDD](skills/tdd-extraction/SKILL.md) |
 | Product discovery / ambiguous requirements | [Requirements clarity](skills/requirements-clarity/SKILL.md), [PRD](templates/PRD.md) only if needed |
 | Multi-story / cross-system delivery | [Incremental delivery](skills/incremental-delivery/SKILL.md), [Architecture](core/architecture.md) |
 | Code or specification review | [Evidence review](skills/evidence-review/SKILL.md), [Quality](core/quality.md) |
 | Lean / bloat / overengineering review | [Complexity review](skills/complexity-review/SKILL.md) |
-| UI implementation | [Frontend UI](skills/frontend-ui/SKILL.md); add only relevant specialists below |
+| UI implementation | [Frontend UI](skills/frontend-ui/SKILL.md), plus only relevant specialists below |
 | Research and product discovery | [ux-research](skills/ux-research/SKILL.md) |
 | Information architecture and navigation | [information-architecture](skills/information-architecture/SKILL.md) |
 | Interaction design and workflow patterns | [interaction-design](skills/interaction-design/SKILL.md) |
@@ -55,11 +55,11 @@ Choose the primary workflow once; add specialist guidance only when needed. Foll
 | UX acceptance review (rather than generic code review) | [ux-quality-review](skills/ux-quality-review/SKILL.md) |
 | Explicit scroll-bound video | [Video scrubbing](skills/video-scrubbing/SKILL.md), [Scroll/motion](frontend/scroll-motion.md) |
 | Accessibility / motion / performance | [Accessibility](frontend/accessibility.md), [Scroll/motion](frontend/scroll-motion.md), [Performance](frontend/performance.md) as relevant |
-| API / data / permissions | [API](backend/api.md), [Data](backend/data-and-schema.md), [Auth](backend/auth.md) as relevant; [REST skill](skills/rest-guidelines/SKILL.md) only for REST |
+| API / data / permissions | [API](backend/api.md), [Data](backend/data-and-schema.md), [Auth](backend/auth.md) as relevant, and the [REST skill](skills/rest-guidelines/SKILL.md) only for REST |
 | Cache / external integrations | [Caching](backend/caching.md), [Integrations](backend/integrations.md) as relevant |
 | Security / LLM | [Security](security/security.md), [Web API](security/web-api.md), [Model security](security/owasp-llm.md), [Security skill](skills/security-owasp/SKILL.md) as relevant |
 | Dependency / asset licensing | [Licensing](legal/licensing.md) |
-| Public launch / legal change | Identify jurisdiction and applicable duties; [Legal maintenance](legal/legal-maintenance.md) for relevant data-processing changes |
+| Public launch / legal change | Identify jurisdiction and applicable duties, and read [Legal maintenance](legal/legal-maintenance.md) for relevant data-processing changes |
 | German/EU public surface | [Compliance DE](legal/compliance-de.md), [Launch skill](skills/launch-compliance-audit/SKILL.md) where applicable |
 | Tests / CI | [Testing strategy](testing/strategy.md), [Contracts CI](testing/contracts-ci.md) and relevant [unit](testing/unit.md) or [E2E](testing/e2e.md) |
 | Git / PR / release | [Git](core/git.md), [PR checklist](checklists/pr.md), [Release checklist](checklists/release.md) |
@@ -90,7 +90,7 @@ Choose the primary workflow once; add specialist guidance only when needed. Foll
 | Bug diagnosis | [Systematic debugging](skills/systematic-debugging/SKILL.md) |
 
 
-| Visual polish / generic appearance critique | [Frontend taste](skills/frontend-taste/SKILL.md); use visual-design instead for art direction |
+| Visual polish / generic appearance critique | [Frontend taste](skills/frontend-taste/SKILL.md), and use visual-design instead for art direction |
 | Agent-written text (PR, comments, docs, copy) | [Humanize output](skills/humanize-output/SKILL.md) |
 | Writing or changing AXON documents | [Language standard](core/language-standard.md) |
 

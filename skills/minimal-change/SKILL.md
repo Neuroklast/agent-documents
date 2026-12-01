@@ -18,7 +18,7 @@ The goal is the smallest complete change that satisfies the request. Completenes
 ## During implementation
 
 - Prefer editing existing functions over creating new ones.
-- Prefer existing patterns, utilities and libraries already in the repo.
+- Prefer existing patterns, utilities and libraries already in the repository.
 - Do not add configuration flags, feature toggles or extension points for hypothetical future needs.
 - Do not reformat, rename or restructure code outside the necessary path.
 - Do not introduce a new dependency unless the task explicitly requires it or no existing solution works.

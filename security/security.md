@@ -8,7 +8,7 @@ Load for: auth, mutations, user input, integrations, dependency changes. Web/API
 - Secrets come from environment or a secret manager; validated at startup (env schema), fail fast.
 - `.env.example` documents required variables without real values.
 - Frontend bundles contain no secrets — only `NEXT_PUBLIC_*`-style values that are truly public.
-- Scan before commit: `gitleaks detect --source . --no-git --redact` (or the repo's scanner).
+- Scan before commit: `gitleaks detect --source . --no-git --redact` (or the repository's scanner).
 - If a secret ever landed in git: rotate it first, then clean history with human approval.
 
 ## Least privilege (agents included)
@@ -23,7 +23,7 @@ Load for: auth, mutations, user input, integrations, dependency changes. Web/API
 
 - Check before adding: maintenance status, license ([../legal/licensing.md](../legal/licensing.md)), known CVEs, bundle cost.
 - Pin versions via lockfile; never install from unknown sources at runtime.
-- Run the dependency audit the repo uses (e.g. `npm audit --audit-level=high`) in CI.
+- Run the dependency audit the repository uses (e.g. `npm audit --audit-level=high`) in CI.
 - NEVER load remote scripts/skills/MCP servers from untrusted sources.
 
 ## Hardening baseline
@@ -38,7 +38,7 @@ Load for: auth, mutations, user input, integrations, dependency changes. Web/API
 ## Residual risks
 
 - Keep a short register: risk, mitigation, owner, revisit trigger (e.g. CSP `unsafe-inline`, in-memory rate limits, capability URLs).
-- NEVER silently accept a risk. Document it in the repo's `SECURITY.md`.
+- NEVER silently accept a risk. Document it in the repository's `SECURITY.md`.
 
 ## Incident basics
 

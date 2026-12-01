@@ -35,7 +35,7 @@ Load for: object storage work. Core rules stay in `backend/integrations.md`.
 
 - Reconcile by content hash, not filename.
 - Reconcile missing or mismatched objects through an explicit, idempotent process. Avoid automatic deployment or request-time repair unless designed and tested for the product.
-- Expose storage health through existing operational tooling as needed.
+- Expose storage health through existing operational tooling.
 
 ## Security
 

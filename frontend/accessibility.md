@@ -50,7 +50,7 @@ Legal relevance (BFSG/EU) in [../legal/compliance-de.md](../legal/compliance-de.
 
 - WCAG 2.2 AA target size is at least 24×24 CSS px or sufficient spacing/another applicable exception under criterion 2.5.8. Aim for 44×44 where practical; this is a usability goal, not the AA minimum.
 - Provide a single-pointer alternative to dragging unless an exception applies. Avoid redundant entry and inaccessible authentication barriers; permit password managers and paste.
-- Verify text resize to 200% and reflow at 320 CSS px width (vertical content) or 256 CSS px height (horizontal content) as applicable, including criterion exceptions.
+- Verify text resize to 200%. Verify reflow at 320 CSS px width (vertical content) or 256 CSS px height (horizontal content), including criterion exceptions.
 - NEVER `user-scalable=no`.
 
 ## Dialogs & overlays

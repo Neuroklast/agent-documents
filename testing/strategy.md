@@ -29,7 +29,7 @@ Load for: planning tests, deciding what to test.
 
 - Test behavior, not implementation details. NEVER assert on internal call counts unless that IS the contract.
 - Keep unit tests deterministic; isolate clocks and external dependencies. Integration/E2E tests may use controlled real services with explicit fixtures and bounded timeouts.
-- Every new service: cover dev/mock mode and empty-data mode where the repo has those.
+- Every new service: cover dev/mock mode and empty-data mode where the repository has those.
 - Prefer contract tests (few, named asserts) over assertion spam in loops.
 - Test integrity: [../core/workflow.md](../core/workflow.md).
 
