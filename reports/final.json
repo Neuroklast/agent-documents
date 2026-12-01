@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T09:27:08.822Z",
-  "commit": "a62667726ef0985612db948c1e472672417da1b9",
+  "generatedAt": "2026-12-01T09:51:55.495Z",
+  "commit": "26ff9f12cca9573fd22118cd21a46ed137c184d3",
   "reference": "ASD-STE100 Issue 9 (writing-rules subset; see core/language-standard.md)",
   "metrics": {
     "documents": 138,
     "skills": 39,
-    "words": 40677,
-    "sentences": 3162,
-    "lines": 4901,
-    "estimatedTokens": 73762,
+    "words": 40695,
+    "sentences": 3166,
+    "lines": 4902,
+    "estimatedTokens": 73818,
     "brokenLinks": 0,
     "duplicateLines": 30,
     "testFailures": null,
@@ -53,9 +53,9 @@
         "configuration"
       ],
       "lines": 44,
-      "words": 137,
+      "words": 132,
       "sentences": 6,
-      "tokens": 177
+      "tokens": 170
     },
     {
       "path": ".github/ISSUE_TEMPLATE/task.md",
@@ -160,9 +160,9 @@
         "descriptive"
       ],
       "lines": 10,
-      "words": 176,
+      "words": 172,
       "sentences": 15,
-      "tokens": 364
+      "tokens": 359
     },
     {
       "path": "backend/api.md",
@@ -171,9 +171,9 @@
         "descriptive"
       ],
       "lines": 40,
-      "words": 277,
+      "words": 279,
       "sentences": 25,
-      "tokens": 478
+      "tokens": 482
     },
     {
       "path": "backend/auth.md",
@@ -236,9 +236,9 @@
         "historical"
       ],
       "lines": 40,
-      "words": 382,
-      "sentences": 25,
-      "tokens": 794
+      "words": 388,
+      "sentences": 29,
+      "tokens": 803
     },
     {
       "path": "checklists/launch.md",
@@ -397,9 +397,9 @@
         "descriptive"
       ],
       "lines": 81,
-      "words": 861,
+      "words": 863,
       "sentences": 72,
-      "tokens": 1401
+      "tokens": 1403
     },
     {
       "path": "core/monorepo.md",
@@ -683,10 +683,10 @@
       "category": [
         "descriptive"
       ],
-      "lines": 192,
-      "words": 1748,
+      "lines": 193,
+      "words": 1765,
       "sentences": 4,
-      "tokens": 3557
+      "tokens": 3606
     },
     {
       "path": "native/mobile.md",
@@ -886,9 +886,9 @@
         "descriptive"
       ],
       "lines": 42,
-      "words": 795,
+      "words": 797,
       "sentences": 83,
-      "tokens": 1502
+      "tokens": 1507
     },
     {
       "path": "SKILL.md",
@@ -916,9 +916,9 @@
         "descriptive"
       ],
       "lines": 21,
-      "words": 190,
+      "words": 186,
       "sentences": 17,
-      "tokens": 386
+      "tokens": 383
     },
     {
       "path": "skills/async-ui/SKILL.md",
@@ -1307,9 +1307,9 @@
         "descriptive"
       ],
       "lines": 45,
-      "words": 313,
+      "words": 315,
       "sentences": 28,
-      "tokens": 541
+      "tokens": 543
     },
     {
       "path": "stack/cpp-juce.md",

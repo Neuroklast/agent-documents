@@ -57,7 +57,7 @@ Entry point: `node scripts/check-docs.mjs`. The module is `scripts/language-chec
 | Level | Rules | Effect |
 | --- | --- | --- |
 | Error | `sentence-length` over 45 words. Register format. Duplicate register entries. Exception format. Exception file and check references | Fails the check (exit code 1) |
-| Warning | `sentence-length` over 25 words, `frontmatter-description`, `ambiguous-expression`, `passive-voice`, `compound-instruction`, `term-consistency`, `unclear-reference`, `unclosed-fence` | Requires examination; never fails the run |
+| Warning | `sentence-length` over 25 words (frontmatter descriptions included), `ambiguous-expression`, `passive-voice`, `compound-instruction`, `term-consistency`, `unclear-reference`, `unclosed-fence` | Requires examination; never fails the run |
 
 - Each diagnostic has the fields file, line, column, rule, severity, message, suggestion.
 - Warnings are possible problems; they do not prove a violation. A passing check does not prove STE compliance.

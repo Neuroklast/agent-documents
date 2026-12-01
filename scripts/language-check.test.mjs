@@ -145,7 +145,7 @@ test("exception registry: valid entry, bad file, unknown check, missing fields",
 });
 
 test("known checks list contains every deterministic rule name", () => {
-  for (const check of ["sentence-length", "ambiguous-expression", "passive-voice", "compound-instruction", "term-consistency", "unclear-reference", "unclosed-fence", "frontmatter-description"]) {
+  for (const check of ["sentence-length", "ambiguous-expression", "passive-voice", "compound-instruction", "term-consistency", "unclear-reference", "unclosed-fence"]) {
     assert.ok(KNOWN_CHECKS.includes(check), check);
   }
 });

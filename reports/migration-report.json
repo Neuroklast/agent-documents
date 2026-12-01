@@ -40,7 +40,8 @@
   "languageWarnings": {
     "beforeMigration": { "ambiguous-expression": 15, "compound-instruction": 581, "passive-voice": 100, "term-consistency": 83, "sentence-length": 44, "unclear-reference": 1, "errors": 0 },
     "afterMigration": { "compound-instruction": 530, "passive-voice": 93, "sentence-length": 38, "term-consistency": 3, "ambiguous-expression": 0, "unclear-reference": 0, "errors": 0 },
-    "note": "Remaining warnings concentrate in historical records (lessons/, CHANGELOG), descriptive/eval documents and semicolon-joined style outside migrated groups. Warnings require examination; they do not prove violations."
+    "note": "Remaining warnings concentrate in historical records (lessons/, CHANGELOG), descriptive/eval documents and semicolon-joined style outside migrated groups. Warnings require examination; they do not prove violations.",
+    "acceptedAfterReview": "Ambiguity warnings restored by semantic review ('where possible'/'as needed'/'significantly' without original-supplied conditions) are examined and accepted: SETUP.md docs layout, backend/api.md schema library, stack/cloudflare-r2.md health exposure, ai/engineering.md checks, ai-interaction-ux input/correction, feature template. Their ambiguity is recorded here per policy, not resolved by invented conditions."
   },
   "documentClassification": {
     "method": "Category per file recorded in reports/baseline.json and reports/final.json (files[] with category arrays).",
@@ -72,8 +73,11 @@
   },
   "semanticReview": {
     "status": "EXECUTED",
-    "method": "Independent read-only reviewer agent compared the full diff fdda73f..HEAD against the stated change-type allowlist and mandatory-rule preservation criteria.",
-    "result": "See final PR/report text; blocking findings would be fixed before merge. Review-only agent has no write access."
+    "method": "Two independent read-only reviewer agents. Review 1 verified HEAD-state self-consistency (policy scope, exception correctness, router links, residual-term scan) but had no shell access for diff comparison. Review 2 compared the complete exported diff (fdda73f..HEAD, 63 Markdown files + tooling) against the change-type allowlist.",
+    "review2Result": "1 blocking violation (SETUP.md passive-to-active rewrite reassigned the authorizing actor to the implementing agent) and 7 minor condition/scope drifts (hedging terms removed where the original supplied no concrete condition).",
+    "correction": "All 8 findings corrected by restoring the original meaning (original actor and original conditions kept); the corresponding passive-voice and ambiguous-expression warnings are recorded as examined and accepted, not silently weakened. Also removed the unused frontmatter-description rule name flagged by the tooling review.",
+    "protectedContent": "legal/compliance-de.md unchanged; CHANGELOG/DECISIONS historical entries untouched except an added dated entry; lessons rows term-only; LICENSE unchanged; all prohibition and threshold text verified intact by review 2.",
+    "reviewOnlyAgent": "No write access; no production code changed by reviewers."
   },
   "limitations": [
     "Automatic language checks are heuristics; warnings are possible problems, not proof of violations; a passing check does not prove ASD-STE100 compliance.",

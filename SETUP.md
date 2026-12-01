@@ -20,11 +20,11 @@ Check the [router](AGENTS.md), [skill index](skills/README.md), [workflow](core/
 
 ## 3. Establish living documentation
 
-Use the existing docs layout. Identify owners for architecture, public contracts, configuration, data, security, operations and testing where applicable. Record real behavior and verification commands. Do not generate empty documents for topics that do not exist.
+Use the existing docs layout where possible. Identify owners for architecture, public contracts, configuration, data, security, operations and testing where applicable. Record real behavior and verification commands. Do not generate empty documents for topics that do not exist.
 
 Add an explicit instruction to every coding workflow. Assess documentation impact. Update affected canonical docs in the same change. Record verification. Explain unchanged docs when relevant. Use [documentation guidance](core/docs-system.md) and [quality criteria](core/quality.md).
 
-If the project has CI and you authorized the change, implement the smallest executable documentation gate with its existing tooling. Follow [living documentation gate](testing/living-docs-gate.md). Map source areas to doc owners. Check relevant diffs. Test positive and negative cases. Make the check required if supported and approved. No fake evidence, no blanket "touch a doc" rule, no deployment or settings change without authority. If enforcement is unavailable, report it as advisory.
+Where the project has CI and the change is authorized, implement the smallest executable documentation gate using its existing tooling. Follow [living documentation gate](testing/living-docs-gate.md). Map source areas to doc owners. Check relevant diffs. Test positive and negative cases. Make the check required if supported and approved. No fake evidence, no blanket "touch a doc" rule, no deployment or settings change without authority. If enforcement is unavailable, report it as advisory.
 
 ## 4. Maintain the selection as the project evolves
 

@@ -21,7 +21,7 @@ const UNCLEAR_RE = /\b(this|it|they)\s+(should|must|will|can|may)\b/i;
 const SENTENCE_SPLIT = /(?<=[.!?])\s+(?=[A-Z`*"'\-([\d])/;
 
 export const KNOWN_CHECKS = [
-  "sentence-length", "frontmatter-description", "ambiguous-expression", "passive-voice",
+  "sentence-length", "ambiguous-expression", "passive-voice",
   "compound-instruction", "term-consistency", "unclear-reference", "unclosed-fence",
 ];
 
