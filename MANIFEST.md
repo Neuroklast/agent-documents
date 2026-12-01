@@ -25,7 +25,10 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 
 | Path | Purpose | Read when |
 | --- | --- | --- |
-| [scripts/check-docs.mjs](scripts/check-docs.mjs) | Validates budgets, skill frontmatter, links, MANIFEST coverage | Docs/CI changes |
+| [scripts/check-docs.mjs](scripts/check-docs.mjs) | Validates budgets, skill frontmatter, links, MANIFEST coverage, language rules | Docs/CI changes |
+| [scripts/language-check.mjs](scripts/language-check.mjs) | Language diagnostics module (STE subset + AXON extensions) | Language-check changes |
+| [scripts/language-check.test.mjs](scripts/language-check.test.mjs) | Regression tests for the language checks | Language-check changes |
+| [scripts/measure-docs.mjs](scripts/measure-docs.mjs) | Inventory and size metrics for language-migration evidence | Baseline or final measurement |
 | [scripts/install-skills.mjs](scripts/install-skills.mjs) | Copies `skills/` into `.agents/skills/` and `.claude/skills/` | Adopting skills into a project |
 | [scripts/install-skills.test.mjs](scripts/install-skills.test.mjs) | Installer default and link-rewrite regression tests | Changing skill installation |
 | [examples/hooks/README.md](examples/hooks/README.md) | Deterministic gate hook examples (Claude Code) | Setting up enforcement |
@@ -49,6 +52,13 @@ Maintainer index — read when adding, renaming, or auditing files, **not** at s
 | [core/architecture-quality-programme.md](core/architecture-quality-programme.md) | Phased architecture remediation and acceptance evidence | Repo-wide quality programme |
 | [core/regression.md](core/regression.md) | Blast radius, fix≠feature, regression matrix | Bugfixes, refactors |
 | [core/docs-system.md](core/docs-system.md) | Living docs, maintenance matrix, decision log | Every session end |
+| [core/language-standard.md](core/language-standard.md) | Language policy (ASD-STE100 subset + AXON extensions), checker contract | Creating or changing AXON documents |
+## Language
+
+| Path | Purpose | Read when |
+| --- | --- | --- |
+| [language/terminology.json](language/terminology.json) | AXON technical term register | Adding a term; language review |
+| [language/exceptions.json](language/exceptions.json) | Language-check exceptions with reasons | Adding or auditing an exception |
 ## frontend/
 
 | Path | Purpose | Read when |

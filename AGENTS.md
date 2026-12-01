@@ -92,6 +92,7 @@ Choose the primary workflow once; add specialist guidance only when needed. Foll
 
 | Visual polish / generic appearance critique | [Frontend taste](skills/frontend-taste/SKILL.md); use visual-design instead for art direction |
 | Agent-written text (PR, comments, docs, copy) | [Humanize output](skills/humanize-output/SKILL.md) |
+| Writing or changing AXON documents | [Language standard](core/language-standard.md) |
 
 ## Finish
 

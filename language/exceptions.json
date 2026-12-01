@@ -1,0 +1,10 @@
+[
+  {
+    "file": "legal/compliance-de.md",
+    "check": "*",
+    "reason": "German legal reference text (DDG, TDDDG, DSGVO, BFSG). Mandatory legal wording must stay unchanged; the language policy does not apply to it.",
+    "scope": "complete file",
+    "reviewer": "maintainer",
+    "reviewCondition": "Re-examine when the file changes; the exemption covers the legal text only, not new English prose added to it."
+  }
+]

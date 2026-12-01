@@ -18,6 +18,7 @@ Maintainer reference. Use the task router during normal sessions.
 | REST wire format (paths, JSON, methods, status, errors, pagination) | `skills/rest-guidelines/SKILL.md` |
 | Release ritual | `checklists/release.md` |
 | Rule lifecycle (add/delete) | `core/context-budget.md` |
+| Language policy (profiles, terminology, exceptions, checker contract) | `core/language-standard.md` |
 | Decision log | `DECISIONS.md` |
 
 | Deployment and rollout | `operations/deployment.md` |
