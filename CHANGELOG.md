@@ -7,6 +7,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- 2026-12-01: Adopt controlled technical English as the AXON language policy. The canonical policy in `core/language-standard.md` applies an ASD-STE100 Issue 9 writing-rules subset plus explicit AXON extensions. The term register is `language/terminology.json`; the exception registry is `language/exceptions.json`. Deterministic language checks run inside `scripts/check-docs.mjs` with regression tests. The revised language covers entry points, core rules and cross-repository terminology. Migration evidence is in `reports/`. No compliance claim is made; warnings and remaining limits are recorded.
+
 - Add mandatory agent integrity guidance against evaluator gaming, fabricated evidence, concealed failures and self-approval; distinguish complete, partial, blocked and unverified outcomes, and document independent acceptance and enforcement boundaries.
 
 - Adopt the product name AXON by Neuroklast; keep repository paths and skill IDs compatible.

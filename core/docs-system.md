@@ -34,6 +34,7 @@ Names in these tables are examples, not mandatory files. Reuse existing canonica
 - If nothing changed, state it explicitly: `Docs: unchanged because <reason>`.
 - Docs MUST match code facts (TTLs, cookie names, processor names, limits, versions). Wrong docs are worse than no docs.
 - Keep one canonical rule owner. Update genuinely affected references. Split by responsibility, not section count.
+- For AXON documents, run the language check (`node scripts/check-docs.mjs`) and follow [language-standard.md](language-standard.md). Get a semantic review for changes to mandatory instructions.
 - Prefer structural gates over prose bans: if a rule matters, add a CI contract script ([../testing/contracts-ci.md](../testing/contracts-ci.md)).
 
 ## Decision log

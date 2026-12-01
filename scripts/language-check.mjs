@@ -295,10 +295,19 @@ export function runLanguageChecks(root, rel, readMd, pushError, pushWarning) {
       pushError(`language: language/exceptions.json: ${error.message}`);
     }
   }
-  // Exempt documents from the exception registry.
-  const exempt = new Set(exceptions.filter((e) => e && e.check === "*").map((e) => String(e.file).replace(/\\/g, "/")));
+  // Exempt documents from the exception registry: "*" skips the file; named checks skip that rule.
+  const entries = Array.isArray(exceptions) ? exceptions : [];
+  const fileExempt = new Set(entries.filter((e) => e && e.check === "*").map((e) => String(e.file).replace(/\\/g, "/")));
+  const checkExempt = new Map();
+  for (const e of entries) {
+    if (!e || e.check === "*" || typeof e.file !== "string") continue;
+    const key = e.file.replace(/\\/g, "/");
+    if (!checkExempt.has(key)) checkExempt.set(key, new Set());
+    checkExempt.get(key).add(e.check);
+  }
   for (const file of readMd()) {
-    if (exempt.has(rel(file))) continue;
+    if (fileExempt.has(rel(file))) continue;
+    const skipRules = checkExempt.get(rel(file)) ?? new Set();
     let text;
     try {
       text = readFileSync(file, "utf8");
@@ -309,6 +318,7 @@ export function runLanguageChecks(root, rel, readMd, pushError, pushWarning) {
     try {
       const { diagnostics } = analyze(text, rel(file));
       for (const d of diagnostics) {
+        if (skipRules.has(d.rule)) continue;
         const message = `${rel(file)}:${d.line}:${d.column} ${d.rule}: ${d.message} (${d.suggestion})`;
         if (d.severity === "error") pushError(message);
         else if (d.severity === "warning") pushWarning(message);

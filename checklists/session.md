@@ -20,7 +20,7 @@ Definition of Done: [../core/quality.md](../core/quality.md).
 
 ## 3. Docs
 
-Walk the maintenance matrix in [../core/docs-system.md](../core/docs-system.md) and the legal trigger table ([../legal/legal-maintenance.md](../legal/legal-maintenance.md)); update each affected doc or record `Docs: unchanged because <reason>`.
+Walk the maintenance matrix in [../core/docs-system.md](../core/docs-system.md) and the legal trigger table ([../legal/legal-maintenance.md](../legal/legal-maintenance.md)); update each affected doc or record `Docs: unchanged because <reason>`. For AXON documents, run the language check and follow the [language standard](../core/language-standard.md). Get a semantic review for changes to mandatory instructions.
 
 ## 4. Git
 

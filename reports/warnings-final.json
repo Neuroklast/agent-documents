@@ -1,0 +1,907 @@
+{
+  "baseline": null,
+  "counts": {
+    "compound-instruction": 530,
+    "passive-voice": 93,
+    "sentence-length": 38,
+    "term-consistency": 3
+  },
+  "perFile": {
+    ".github/PULL_REQUEST_TEMPLATE.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "adapters/gemini-cli.md": [
+      "compound-instruction:warning"
+    ],
+    "adapters/opencode.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "ai/engineering.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/api.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/auth.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/caching.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/data-and-schema.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/integrations.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "backend/performance.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "CHANGELOG.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "sentence-length:error",
+      "term-consistency:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning"
+    ],
+    "checklists/launch.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "checklists/pr.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "checklists/release.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "checklists/session.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "core/agent-orchestration.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "core/architecture-quality-programme.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "core/brownfield.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "core/clean-code.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "core/handoff.md": [
+      "compound-instruction:warning"
+    ],
+    "core/language-standard.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "core/monorepo.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "core/regression.md": [
+      "compound-instruction:warning"
+    ],
+    "DECISIONS.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "eval/protocol.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "eval/README.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "eval/run-format.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "examples/hooks/README.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "frontend/accessibility.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "frontend/components.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "frontend/design.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "frontend/performance.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "frontend/scroll-motion.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "frontend/ui.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "frontend/ux.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "legal/compliance-de.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "legal/legal-maintenance.md": [
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "legal/licensing.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "lessons/data-auth.md": [
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning"
+    ],
+    "lessons/process.md": [
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "lessons/README.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "lessons/realtime-native.md": [
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "lessons/ui-ux.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "lessons/web-platform.md": [
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning"
+    ],
+    "MANIFEST.md": [
+      "compound-instruction:warning"
+    ],
+    "native/mobile.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "operations/deployment.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "operations/incidents.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "operations/observability.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "operations/resilience.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "README.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "roles/architect.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "roles/compliance-officer.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "roles/README.md": [
+      "passive-voice:warning"
+    ],
+    "roles/reviewer.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "roles/security-auditor.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "roles/tester.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "security/owasp-llm.md": [
+      "passive-voice:warning"
+    ],
+    "security/security.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "security/supply-chain.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "security/web-api.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "SECURITY.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "SETUP.md": [
+      "sentence-length:warning"
+    ],
+    "skills/accessible-ui/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/ai-interaction-ux/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/async-ui/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/c-realtime/SKILL.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/change-plan-review/SKILL.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/complexity-review/SKILL.md": [
+      "passive-voice:warning"
+    ],
+    "skills/context-thread/SKILL.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/data-heavy-ui/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/data-migration/SKILL.md": [
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/design-systems/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/evidence-review/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/forms-and-content/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/frontend-architecture/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/frontend-taste/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/frontend-ui/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/humanize-output/SKILL.md": [
+      "compound-instruction:warning",
+      "term-consistency:warning",
+      "term-consistency:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/incident-response/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/incremental-delivery/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/information-architecture/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/interaction-design/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/launch-compliance-audit/SKILL.md": [
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/load-contract/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/minimal-change/SKILL.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "skills/plan-first/SKILL.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "skills/pr-comment-concise/SKILL.md": [
+      "passive-voice:warning"
+    ],
+    "skills/README.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/repository-context/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/requirements-clarity/SKILL.md": [
+      "sentence-length:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/responsive-ui/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/rest-guidelines/SKILL.md": [
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "skills/security-owasp/SKILL.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/systematic-debugging/SKILL.md": [
+      "passive-voice:warning"
+    ],
+    "skills/tdd-extraction/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ],
+    "skills/trustworthy-ux/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/ui-performance-motion/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/ux-quality-review/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/verification-before-done/SKILL.md": [
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "skills/video-scrubbing/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "skills/visual-design/SKILL.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "stack/cloudflare-r2.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "stack/cpp-juce.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "stack/nextjs.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "stack/supabase.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "stack/typescript.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "templates/ADR.md": [
+      "compound-instruction:warning"
+    ],
+    "templates/deviation-record.md": [
+      "passive-voice:warning"
+    ],
+    "templates/feature-spec.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "templates/quality-journal-entry.md": [
+      "passive-voice:warning"
+    ],
+    "testing/contracts-ci.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "testing/e2e.md": [
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning"
+    ],
+    "testing/living-docs-gate.md": [
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
+    ],
+    "testing/strategy.md": [
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "passive-voice:warning"
+    ],
+    "testing/unit.md": [
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning"
+    ]
+  }
+}
