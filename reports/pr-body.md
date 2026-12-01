@@ -31,31 +31,32 @@ ASD-STE100 Simplified Technical English, Issue 9, published 2025-01-15, maintain
 
 ## Preserved requirements
 
-Verified by a two-stage independent semantic review of the full diff (63 changed Markdown files + tooling):
+Verified by a two-stage independent semantic review of the full diff (62 changed Markdown files + tooling; review diffs were regenerated after the corrections and then removed from the repo):
 
 - All NEVER/Do-not prohibitions intact; all numbers/thresholds unchanged; AGENTS.md router targets identical; every deletion paired with an equivalent re-emission.
 - Review 1 flagged scope gaps (no shell access); review 2 compared the complete exported diff, found 1 blocking violation (SETUP.md authorization-actor reassignment) and 7 minor condition drifts — **all corrected in 527b76d** by restoring the original actor and conditions. Corresponding ambiguity warnings are recorded as examined and accepted in `reports/migration-report.json`.
 
 ## Test results
 
-- `node --test`: 38 tests, 37 pass, 0 fail, 1 skip (win32-only symlink test, documented).
-- `node scripts/check-docs.mjs`: exit 0, 138 files checked, 645 warnings recorded, 0 errors.
+- `node --test`: 43 tests, 42 pass, 0 fail, 1 skip (win32-only symlink test, documented). Includes integration tests for the checker wiring (exemptions, per-check skip, unreadable-file error) added after the semantic review.
+- `node scripts/check-docs.mjs`: exit 0, 139 files checked, 0 errors. The exact current warning total is printed by each run and recorded per rule in `reports/warnings-final.json` (the PR body is itself a checked document, so a fixed total here would drift with every edit).
 - Installer: full test suite passes; live smoke install into a clean project verified (2 skills, hashes, rewritten links).
+- Post-review checker hardening: table pipes no longer count as words (removes a false-error path on long table cells), abbreviation dots (`e.g.`, `i.e.`, `vs.`, `cf.`) no longer split sentences, and the term/phrase matchers are precompiled.
 
 ## Baseline → Final measurements
 
 | Metric | Baseline (fdda73f) | Final |
 | --- | --- | --- |
-| Documents | 137 | 138 |
+| Documents | 137 | 139 |
 | Skills | 39 | 39 |
-| Words | 39,257 | 40,695 |
-| Sentences | 2,990 | 3,166 |
-| Lines | 4,798 | 4,902 |
-| Estimated tokens | 71,206 | 73,818 |
+| Words | 39,257 | 41,918 |
+| Sentences | 2,990 | 3,211 |
+| Lines | 4,798 | 4,997 |
+| Estimated tokens | 71,206 | 76,007 |
 | Broken links | 0 | 0 |
 | Existing test/doc-check failures | 0 | 0 |
 
-No tokenizer available; token counts are bytes/4 estimates applied identically to both sides. Warnings before → after: ambiguous 15→0, terms 83→3 (2 covered by a documented exception), sentence-length 44→38, compound 581→530, passive 100→93.
+No tokenizer available; token counts are bytes/4 estimates applied identically to both sides. Growth comes from the new policy, register, exception registry and report documents plus sentence splitting. Warnings before → after (raw counts on the final tree, after the post-review checker hardening): ambiguous 15→7, terms 83→5, sentence-length 44→25, compound 581→551, passive 100→106 (the restored review corrections and the report documents themselves add legitimate descriptive passives). The CI path applies the registry exceptions; errors are 0.
 
 ## Agent evaluation: NOT RUN
 
@@ -70,11 +71,11 @@ The paired A/B protocol (eval/protocol.md, scorer `node eval/score.mjs pairs run
 | Terminology register | PASS | `language/terminology.json` + register format/duplicate tests |
 | Language checker | PASS | `scripts/language-check.mjs` wired into `check-docs.mjs`; exit codes preserved |
 | Checker tests | PASS | `node --test` 37 pass / 0 fail; TDD red-green recorded in session |
-| Documentation migration | FAIL | Partial by design: Groups A, B, H, I complete; C–F terminology + targeted fixes only; 530 compound/93 passive/38 length warnings remain and are recorded |
+| Documentation migration | FAIL | Partial by design: Groups A, B, H, I complete; C–F terminology + targeted fixes only; 551 compound / 106 passive / 25 sentence-length warnings remain and are recorded |
 | Semantic review | PASS | Two-stage independent review; blocking + 7 minor findings all corrected (527b76d) |
 | Installer compatibility | PASS | Installer tests + clean-project smoke install |
 | Host compatibility | PASS | Host-adapter tests unchanged and green; adapters/README.md revised |
-| Context budget | PASS | Budgets enforced (AGENTS 102/120, MANIFEST 196/200, skills ≤100); no security text removed to save tokens |
+| Context budget | PASS | Budgets enforced (AGENTS 102/120, MANIFEST 193/200, skills ≤100); no security text removed to save tokens |
 | Agent evaluation | NOT RUN | No live model/host available; conditions prepared and documented |
 | Final verification | PASS | check-docs exit 0; node --test exit 0; LICENSE/legal/permissions diffs empty |
 

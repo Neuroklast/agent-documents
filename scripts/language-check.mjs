@@ -15,10 +15,17 @@ const AMBIGUOUS = [
   "where possible", "and so on", "etc.", "properly", "appropriately", "reasonably",
   "significantly", "adequately", "sufficiently", "user-friendly", "cleanly", "robust",
 ];
+// Precompiled once; regex construction inside the per-sentence loop was the hot path.
+const AMBIGUOUS_RES = AMBIGUOUS.map((phrase) => ({
+  phrase,
+  re: new RegExp(`\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i"),
+}));
 const PASSIVE_RE = /\b(is|are|was|were|be|been|being)\s+(\w+ed|\w+en|given|taken|done|made|set|run|kept)\b/i;
 const COMPOUND_RE = /\band then\b|;\s|\bafter that\b|,\s*then\s/i;
 const UNCLEAR_RE = /\b(this|it|they)\s+(should|must|will|can|may)\b/i;
 const SENTENCE_SPLIT = /(?<=[.!?])\s+(?=[A-Z`*"'\-([\d])/;
+// Abbreviation dots must not split a sentence (they are not sentence ends).
+const ABBREV_DOT = /\b(e\.g|i\.e|vs|cf)\./gi;
 
 export const KNOWN_CHECKS = [
   "sentence-length", "ambiguous-expression", "passive-voice",
@@ -85,7 +92,14 @@ function segment(text) {
     if (inFence) continue;
     const masked = maskInlineSpans(raw);
     const stripped = masked.replace(/^\s*(?:[-*+]\s+|\d+[.)]\s+|>\s?)/, "");
-    if (/^\s*(#{1,6}\s|\|)/.test(masked) || /^\s*[-*+]\s|\d+[.)]\s|>\s?/.test(raw)) {
+    if (/^\s*\|/.test(masked)) {
+      // Table row: each cell is its own prose unit; pipes must not count as words.
+      for (const cell of masked.split("|")) {
+        if (cell.trim()) units.push({ line: i + 1, text: cell.trim() });
+      }
+      continue;
+    }
+    if (/^\s*#{1,6}\s/.test(masked) || /^\s*[-*+]\s|\d+[.)]\s|>\s?/.test(raw)) {
       if (masked.trim()) units.push({ line: i + 1, text: masked });
       continue;
     }
@@ -96,8 +110,8 @@ function segment(text) {
 }
 
 function splitSentences(unitText) {
-  const trimmed = unitText.trim();
-  return trimmed.split(SENTENCE_SPLIT);
+  const masked = unitText.trim().replace(ABBREV_DOT, (m) => m.slice(0, -1) + "\u0001");
+  return masked.split(SENTENCE_SPLIT).map((s) => s.replace(/\u0001/g, "."));
 }
 
 function countWords(sentence) {
@@ -130,8 +144,7 @@ export function analyze(text, file = "input.md") {
           "Split the sentence or shorten it; keep necessary conditions with the instruction."));
       }
       const lower = sentence.toLowerCase();
-      for (const phrase of AMBIGUOUS) {
-        const re = new RegExp(`\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+      for (const { phrase, re } of AMBIGUOUS_RES) {
         if (re.test(sentence)) {
           diagnostics.push(diag(file, unit.line, column, "ambiguous-expression", "warning",
             `Possible ambiguous expression: "${phrase}".`,
@@ -153,15 +166,12 @@ export function analyze(text, file = "input.md") {
           "Possible unclear reference (this/it/they plus modal).",
           "Name the referent directly."));
       }
-      if (TERMS) {
-        for (const entry of TERMS) {
-          for (const avoid of entry.avoidTerms ?? []) {
-            const re = new RegExp(`\\b${avoid.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-            if (re.test(sentence)) {
-              diagnostics.push(diag(file, unit.line, column, "term-consistency", "warning",
-                `Term "${avoid}" in a context registered to "${entry.term}".`,
-                `Use "${entry.term}".`));
-            }
+      if (TERM_MATCHERS) {
+        for (const { term, avoid, re } of TERM_MATCHERS) {
+          if (re.test(sentence)) {
+            diagnostics.push(diag(file, unit.line, column, "term-consistency", "warning",
+              `Term "${avoid}" in a context registered to "${term}".`,
+              `Use "${term}".`));
           }
         }
       }
@@ -170,17 +180,25 @@ export function analyze(text, file = "input.md") {
   return { diagnostics };
 }
 
-// Terminology register is loaded once; analyze() uses it for term-consistency.
-// Default: the repository register next to the module; tests may override with loadTerminology().
-let TERMS = null;
-try {
-  TERMS = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), "..", "language", "terminology.json"), "utf8"));
-} catch { TERMS = null; } // missing register: term-consistency stays off until check-docs loads it
-export function loadTerminology(path) {
-  TERMS = JSON.parse(readFileSync(path, "utf8"));
-  return TERMS;
+// Terminology register is loaded once; analyze() uses precompiled matchers for term-consistency.
+// Default: the repository register next to the module; check-docs may reload it via loadTerminology().
+let TERM_MATCHERS = null;
+function setTerminology(entries) {
+  TERM_MATCHERS = Array.isArray(entries)
+    ? entries.flatMap((entry) => (entry.avoidTerms ?? []).map((avoid) => ({
+        term: entry.term, avoid,
+        re: new RegExp(`\\b${avoid.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i"),
+      })))
+    : null;
 }
-export function _setTerminology(entries) { TERMS = entries; }
+try {
+  setTerminology(JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), "..", "language", "terminology.json"), "utf8")));
+} catch { TERM_MATCHERS = null; } // missing register: term-consistency stays off until check-docs loads it
+export function loadTerminology(path) {
+  const entries = JSON.parse(readFileSync(path, "utf8"));
+  setTerminology(entries);
+  return entries;
+}
 
 // --- Register and exception registry checks (deterministic -> errors) -------
 

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T09:51:55.495Z",
-  "commit": "26ff9f12cca9573fd22118cd21a46ed137c184d3",
+  "generatedAt": "2026-12-01T10:13:48.500Z",
+  "commit": "401e4f479ece7f83a41729fea648a5f39d25820b",
   "reference": "ASD-STE100 Issue 9 (writing-rules subset; see core/language-standard.md)",
   "metrics": {
-    "documents": 138,
+    "documents": 139,
     "skills": 39,
-    "words": 40695,
-    "sentences": 3166,
-    "lines": 4902,
-    "estimatedTokens": 73818,
+    "words": 41918,
+    "sentences": 3211,
+    "lines": 4997,
+    "estimatedTokens": 76007,
     "brokenLinks": 0,
     "duplicateLines": 30,
     "testFailures": null,
@@ -683,10 +683,10 @@
       "category": [
         "descriptive"
       ],
-      "lines": 193,
-      "words": 1765,
+      "lines": 194,
+      "words": 1780,
       "sentences": 4,
-      "tokens": 3606
+      "tokens": 3636
     },
     {
       "path": "native/mobile.md",
@@ -752,6 +752,16 @@
       "words": 599,
       "sentences": 39,
       "tokens": 1281
+    },
+    {
+      "path": "reports/pr-body.md",
+      "category": [
+        "descriptive"
+      ],
+      "lines": 94,
+      "words": 1208,
+      "sentences": 45,
+      "tokens": 2159
     },
     {
       "path": "roles/architect.md",

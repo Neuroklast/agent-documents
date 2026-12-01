@@ -2,7 +2,10 @@
 // Run with: node --test
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyze, checkRegister, checkExceptions, KNOWN_CHECKS } from "./language-check.mjs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, relative } from "node:path";
+import { analyze, checkRegister, checkExceptions, runLanguageChecks, KNOWN_CHECKS } from "./language-check.mjs";
 
 const ERROR = "error";
 const WARNING = "warning";
@@ -155,4 +158,60 @@ test("possible unclear reference produces a warning", () => {
   const hits = byRule(out.diagnostics, "unclear-reference");
   assert.equal(hits.length, 1);
   assert.equal(hits[0].severity, WARNING);
+});
+
+test("table pipes do not inflate the word count", () => {
+  const cell = "Use " + "word ".repeat(40) + "end here.";
+  const out = analyze("| data | " + cell + " |\n");
+  const hits = byRule(out.diagnostics, "sentence-length");
+  assert.equal(hits.length, 1);
+  assert.equal(hits[0].severity, WARNING);
+});
+
+test("table cells are checked as separate units", () => {
+  const long = "Use " + "word ".repeat(44) + "in this cell.";
+  const out = analyze("| short | " + long + " |\n| --- | --- |\n");
+  const hits = byRule(out.diagnostics, "sentence-length");
+  assert.equal(hits.length, 1);
+});
+
+test("abbreviation dot does not split a long sentence", () => {
+  const text = Array.from({ length: 25 }, (_, i) => "w" + i).join(" ")
+    + " e.g. " + Array.from({ length: 24 }, (_, i) => "X" + i).join(" ") + ".";
+  const hits = byRule(analyze(text + "\n").diagnostics, "sentence-length");
+  assert.equal(hits.length, 1);
+  assert.equal(hits[0].severity, ERROR);
+});
+
+test("normal sentence boundary after a period still splits", () => {
+  const out = analyze("Run the checks. Then commit the result.\n");
+  assert.deepEqual(out.diagnostics, []);
+});
+
+test("checker wiring: exemptions, per-check skip and unreadable file error", () => {
+  const dir = mkdtempSync(join(tmpdir(), "axon-langcheck-"));
+  try {
+    mkdirSync(join(dir, "language"), { recursive: true });
+    writeFileSync(join(dir, "language", "terminology.json"), JSON.stringify([
+      { term: "use", pos: "verb", definition: "Employ something.", permittedForms: [], avoidTerms: ["utilize"], category: "general", reason: "plain verb" },
+    ]));
+    writeFileSync(join(dir, "language", "exceptions.json"), JSON.stringify([
+      { file: "skip-all.md", check: "*", reason: "r", scope: "s", reviewer: "m", reviewCondition: "c" },
+      { file: "skip-term.md", check: "term-consistency", reason: "r", scope: "s", reviewer: "m", reviewCondition: "c" },
+    ]));
+    const long = "Use " + "word ".repeat(50) + "end.";
+    writeFileSync(join(dir, "skip-all.md"), long);
+    writeFileSync(join(dir, "skip-term.md"), long + "\nUtilize the thing.\n");
+    const errors = [];
+    const warnings = [];
+    runLanguageChecks(dir,
+      (f) => relative(dir, f).split("\\").join("/"),
+      () => [join(dir, "skip-all.md"), join(dir, "skip-term.md"), join(dir, "ghost.md")],
+      (m) => errors.push(m), (m) => warnings.push(m));
+    assert.equal(errors.filter((e) => e.includes("sentence-length")).length, 1, errors.join("; "));
+    assert.ok(errors.some((e) => e.includes("ghost.md") && e.includes("cannot read")), errors.join("; "));
+    assert.equal(warnings.length, warnings.filter((w) => !w.includes("term-consistency")).length);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

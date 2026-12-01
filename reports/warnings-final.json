@@ -1,12 +1,15 @@
 {
-  "baseline": null,
   "counts": {
-    "compound-instruction": 530,
-    "passive-voice": 93,
-    "sentence-length": 38,
-    "term-consistency": 3
+    "ambiguous-expression": 7,
+    "compound-instruction": 551,
+    "passive-voice": 106,
+    "sentence-length": 25,
+    "term-consistency": 5
   },
   "perFile": {
+    ".github/ISSUE_TEMPLATE/feature.md": [
+      "ambiguous-expression:warning"
+    ],
     ".github/PULL_REQUEST_TEMPLATE.md": [
       "compound-instruction:warning",
       "compound-instruction:warning"
@@ -22,11 +25,13 @@
       "compound-instruction:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "compound-instruction:warning"
+      "compound-instruction:warning",
+      "ambiguous-expression:warning"
     ],
     "backend/api.md": [
       "compound-instruction:warning",
       "compound-instruction:warning",
+      "ambiguous-expression:warning",
       "compound-instruction:warning",
       "compound-instruction:warning"
     ],
@@ -91,8 +96,7 @@
       "compound-instruction:warning",
       "compound-instruction:warning",
       "passive-voice:warning",
-      "sentence-length:error",
-      "term-consistency:warning",
+      "compound-instruction:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
       "sentence-length:warning",
@@ -364,15 +368,9 @@
       "compound-instruction:warning"
     ],
     "lessons/data-auth.md": [
-      "sentence-length:warning",
-      "sentence-length:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
-      "sentence-length:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
@@ -380,20 +378,15 @@
       "compound-instruction:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "compound-instruction:warning",
-      "sentence-length:warning"
+      "compound-instruction:warning"
     ],
     "lessons/process.md": [
-      "sentence-length:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
@@ -411,7 +404,6 @@
     ],
     "lessons/realtime-native.md": [
       "compound-instruction:warning",
-      "sentence-length:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
@@ -437,35 +429,24 @@
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
       "compound-instruction:warning"
     ],
     "lessons/web-platform.md": [
-      "sentence-length:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
-      "sentence-length:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning",
-      "sentence-length:warning",
       "compound-instruction:warning"
     ],
     "MANIFEST.md": [
@@ -508,6 +489,54 @@
       "compound-instruction:warning",
       "passive-voice:warning",
       "passive-voice:warning"
+    ],
+    "reports/pr-body.md": [
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "sentence-length:warning",
+      "sentence-length:warning",
+      "term-consistency:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "term-consistency:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "sentence-length:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "compound-instruction:warning",
+      "term-consistency:warning",
+      "compound-instruction:warning",
+      "passive-voice:warning",
+      "compound-instruction:warning"
     ],
     "roles/architect.md": [
       "compound-instruction:warning",
@@ -575,7 +604,9 @@
       "compound-instruction:warning"
     ],
     "SETUP.md": [
-      "sentence-length:warning"
+      "sentence-length:warning",
+      "ambiguous-expression:warning",
+      "passive-voice:warning"
     ],
     "skills/accessible-ui/SKILL.md": [
       "compound-instruction:warning",
@@ -585,7 +616,9 @@
       "compound-instruction:warning"
     ],
     "skills/ai-interaction-ux/SKILL.md": [
+      "ambiguous-expression:warning",
       "compound-instruction:warning",
+      "ambiguous-expression:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
       "compound-instruction:warning"
@@ -802,6 +835,7 @@
       "passive-voice:warning",
       "compound-instruction:warning",
       "compound-instruction:warning",
+      "ambiguous-expression:warning",
       "compound-instruction:warning"
     ],
     "stack/cpp-juce.md": [
