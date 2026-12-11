@@ -7,7 +7,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
-- Add the interface-design-cycle skill for substantial design work, with a design contract and rendered acceptance evidence. Preserve the existing implementation and read-only review routes.
+- Add the interface-design-cycle skill for substantial design work, with a design contract, a private prototype gate for new or materially redesigned experiences, and rendered acceptance evidence. Preserve the existing implementation and read-only review routes.
 
 - 2026-12-01: Adopt controlled technical English as the AXON language policy. The canonical policy in `core/language-standard.md` applies an ASD-STE100 Issue 9 writing-rules subset plus explicit AXON extensions. The term register is `language/terminology.json`; the exception registry is `language/exceptions.json`. Deterministic language checks run inside `scripts/check-docs.mjs` with regression tests. The revised language covers entry points, core rules and cross-repository terminology. Migration evidence is in `reports/`. No compliance claim is made; warnings and remaining limits are recorded.
 

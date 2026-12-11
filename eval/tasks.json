@@ -30,6 +30,12 @@
     "status": "fixture-not-yet-frozen"
   },
   {
+    "id": "ui-prototype-handoff",
+    "brief": "Redesign a booking flow for a customer with defined typography and long localized content. The approval fixture starts pending.",
+    "acceptance": "Record brief provenance and render one task on mobile and desktop with distinct success and recovery evidence. Keep rollout blocked while approval is pending. Offer approval only for the exact prototype direction. After approval, preserve the original booking behavior.",
+    "status": "fixture-not-yet-frozen"
+  },
+  {
     "id": "performance",
     "brief": "Reduce measured latency",
     "acceptance": "Matched workload and correctness",
