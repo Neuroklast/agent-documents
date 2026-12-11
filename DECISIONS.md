@@ -43,3 +43,10 @@ Format: `YYYY-MM-DD: <decision or check> — <reason>`.
 - Integrate language checks into the existing `scripts/check-docs.mjs` entry point instead of a new checker framework. Errors are reserved for reliably verifiable conditions; language interpretation stays at warning level. Reason: keep exit-code semantics stable and avoid blocking CI on subjective judgments.
 - Sentence-length diagnostics use the STE descriptive limit (25 words) as warning level and 45 words as the deterministic error level. Reason: a hard 20/25-word error threshold would fail on legacy descriptive prose and force mass rewrites without semantic review; the migration shortens high-priority documents first and records remaining warnings.
 - Historical records (CHANGELOG, DECISIONS, lessons) and German legal text are out of rewrite scope; wording there changes only where meaning is provably identical. Reason: preserve decision history and legal wording verbatim.
+
+## 2026-12-11
+
+- Use [Impeccable](https://impeccable.style/docs/) as a reference for project context and distinct design critique and technical audit. AXON reuses its own specialists rather than importing a command suite or a detector.
+- Use [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) as a reference for structured design-system discovery and platform-specific checks. Catalog results can suggest options. They cannot establish brand fit or replace recorded customer decisions.
+- Use [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) as a reference for judging design against the brief. AXON adds a required early task prototype for new or materially redesigned experiences. It separates evidence from approval and makes broader rollout wait for an explicit direction decision.
+- These are differences in workflow and acceptance rules. They are not claims of measured superiority. Compare outcomes using the existing evaluation protocol before asserting an improvement.

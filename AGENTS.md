@@ -37,6 +37,7 @@ Choose the primary workflow once. Add specialist guidance only when the task nee
 | Multi-story / cross-system delivery | [Incremental delivery](skills/incremental-delivery/SKILL.md), [Architecture](core/architecture.md) |
 | Code or specification review | [Evidence review](skills/evidence-review/SKILL.md), [Quality](core/quality.md) |
 | Lean / bloat / overengineering review | [Complexity review](skills/complexity-review/SKILL.md) |
+| Substantial interface design or redesign with a rendered feedback cycle | [Interface design cycle](skills/interface-design-cycle/SKILL.md) |
 | UI implementation | [Frontend UI](skills/frontend-ui/SKILL.md), plus only relevant specialists below |
 | Research and product discovery | [ux-research](skills/ux-research/SKILL.md) |
 | Information architecture and navigation | [information-architecture](skills/information-architecture/SKILL.md) |
