@@ -11,6 +11,7 @@ Load when needed from [AGENTS.md](../AGENTS.md). `SKILL.md` frontmatter defines 
 | [plan-first](plan-first/SKILL.md) | Non-trivial focused implementation |
 | [tdd-extraction](tdd-extraction/SKILL.md) | Failing behavior test before a fix |
 | [rest-guidelines](rest-guidelines/SKILL.md) | REST wire contract |
+| [interface-design-cycle](interface-design-cycle/SKILL.md) | Substantial interface design and iterative browser verification |
 | [frontend-ui](frontend-ui/SKILL.md) | UI implementation |
 | [ux-research](ux-research/SKILL.md) | Research and product discovery |
 | [information-architecture](information-architecture/SKILL.md) | Information architecture and navigation |

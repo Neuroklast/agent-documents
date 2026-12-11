@@ -25,7 +25,7 @@ Created and maintained by Neuroklast · [neuroklast.net](https://neuroklast.net)
 | --- | --- |
 | Existing codebase with repeated AI regressions | [Setup](SETUP.md), [systematic debugging](skills/systematic-debugging/SKILL.md) |
 | Build a feature without unnecessary abstractions | [Plan first](skills/plan-first/SKILL.md), [complexity review](skills/complexity-review/SKILL.md) |
-| Redesign a product interface | [Frontend UI](skills/frontend-ui/SKILL.md), [specialists](skills/README.md) |
+| Redesign a product interface | [Interface design cycle](skills/interface-design-cycle/SKILL.md), [specialists](skills/README.md) |
 | Review a PR or verify a bug fix | [Evidence review](skills/evidence-review/SKILL.md), [verification before done](skills/verification-before-done/SKILL.md) |
 | Keep architectural docs current | [Living docs](core/docs-system.md), [CI gate reference](testing/living-docs-gate.md) |
 | Adopt or update selected skills | [Setup](SETUP.md), installer below |

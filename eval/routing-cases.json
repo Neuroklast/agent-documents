@@ -89,6 +89,32 @@
     ]
   },
   {
+    "id": "ui-design-cycle",
+    "prompt": "Redesign the existing workspace across its main screens. Keep its tasks and identity, set a visual direction, then repeat browser checks across viewports until the result meets the agreed design.",
+    "primary": "interface-design-cycle",
+    "allowedSpecialists": [
+      "visual-design",
+      "frontend-ui",
+      "ux-quality-review"
+    ],
+    "forbidden": [
+      "incremental-delivery"
+    ]
+  },
+  {
+    "id": "ui-design-cycle-read-only",
+    "prompt": "Audit this workspace in the browser. Compare the hierarchy, keyboard use and recovery states across screens, but change no code.",
+    "primary": "ux-quality-review",
+    "allowedSpecialists": [
+      "accessible-ui",
+      "async-ui"
+    ],
+    "forbidden": [
+      "interface-design-cycle",
+      "frontend-ui"
+    ]
+  },
+  {
     "id": "polish",
     "prompt": "Critique the generic appearance of this existing screen; preserve its design system.",
     "primary": "frontend-taste",

@@ -10,7 +10,7 @@ Use [routing-cases.json](routing-cases.json). For each case, give the agent only
 node eval/score.mjs routing answers.json
 ```
 
-The 20 cases cover routine/no-skill decisions, risky plans, data migration, incidents, REST vs GraphQL, overlapping UI workflows, read-only review, context resumption and untrusted input. Expected routes are a maintainer-authored oracle, not a measured model result; independent reviewers should resolve legitimate alternate routes before a held-out trial.
+The 22 cases cover routine/no-skill decisions, risky plans, data migration, incidents, REST vs GraphQL, overlapping UI workflows, read-only review, context resumption and untrusted input. Expected routes are a maintainer-authored oracle, not a measured model result; independent reviewers should resolve legitimate alternate routes before a held-out trial.
 
 ## Paired outcome pilot
 
